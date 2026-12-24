@@ -12,7 +12,12 @@ Current state: **real seed-backed prototype**. This repo now contains:
 
 It now includes a **local-only trusted submissions backend** for QA under `functions/`, plus a moderator/admin UI wired to it. It does not yet have a production submission pipeline or real email delivery.
 
+## Fairground deployment
+
+The canonical deployed version is [Vervaeke Translate in Fairground](https://fg.prismism.com/x/vervaeke-translate). This repository remains the source/development app; the Fairground deployment uses the shared shell and its central Firebase project.
+
 ## Product intent
+
 The app should feel like a "Google Translate" lookalike where the user can:
 - typeahead a known Vervaeke term or phrase
 - translate it into Plain English, French, German, or spoof philosopher modes
