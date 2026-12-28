@@ -3,6 +3,10 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "exports": {
+    ".": "./ride/src/index.ts",
+    "./manifest": "./ride/src/manifest.ts"
+  },
   "scripts": {
     "dev": "vite",
     "backend:dev": "node functions/server.js",

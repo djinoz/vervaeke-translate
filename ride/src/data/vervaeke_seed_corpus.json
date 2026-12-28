@@ -1,0 +1,3066 @@
+[
+  {
+    "term": "4E cognition",
+    "slug": "4e-cognition",
+    "target_language": "plain-english",
+    "translation": "The family of approaches that say mind is not just brain-bound symbol processing, but embodied, embedded, enactive, and extended.",
+    "origin_background": "The 4E umbrella became common as philosophers and cognitive scientists grouped together several anti-brain-bound approaches. Major background sources include Varela, Thompson, and Rosch’s The Embodied Mind (1991) for enactive and embodied themes, and Clark and Chalmers’s The Extended Mind (1998) for the extended-cognition strand.",
+    "vervaeke_usage": "Vervaeke often works inside this broader post-cognitivist space, especially when stressing that cognition is enacted through body, environment, skill, and participatory sense-making rather than only inner representation.",
+    "provenance": [
+      "manual-enrichment",
+      "4e-cogsci-background"
+    ],
+    "source_note_title": "Manual corpus enrichment — 4E cognitive science background",
+    "source_note_id": "manual-4p-4e-2026-07-15",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Added because the app should expose the wider cognitive-science lineage around Vervaeke’s terminology."
+  },
+  {
+    "term": "4Ps of knowing",
+    "slug": "4ps-of-knowing",
+    "target_language": "plain-english",
+    "translation": "Vervaeke’s fourfold map of knowing: propositional, procedural, perspectival, and participatory. The point is that cognition is not exhausted by explicit beliefs or facts.",
+    "origin_background": "This is Vervaeke’s umbrella taxonomy, but it is not made from nothing. Propositional and procedural clearly inherit the older knowing-that / knowing-how distinction, while perspectival and participatory draw on phenomenology, ecological psychology, and embodied or enactive cognitive science. The exact synthesis is distinctively his, but the ingredients are older.",
+    "vervaeke_usage": "He uses the 4Ps to argue that modern people often overvalue propositional knowledge and underappreciate the forms of knowing that actually reorient attention, skill, identity, and world-disclosure.",
+    "provenance": [
+      "manual-enrichment",
+      "Vervaeke core frameworks"
+    ],
+    "source_note_title": "Manual corpus enrichment — Vervaeke core frameworks",
+    "source_note_id": "manual-4p-4e-2026-07-15",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "provisional",
+    "notes": "Added to make the core Vervaeke cognition framework directly searchable in the corpus."
+  },
+  {
+    "term": "6E Cognition",
+    "slug": "6e-cognition",
+    "target_language": "plain-english",
+    "translation": "An expanded embodied view of mind in which cognition is not just in the brain but enacted across body, world, culture, tools, and developmental participation in living systems of meaning.",
+    "origin_background": "The better-known label is 4E cognition—embodied, embedded, enacted, extended. '6E' is a later expanded shorthand used in Vervaeke-adjacent contexts to capture a richer, more participatory and ecological account of mind.",
+    "vervaeke_usage": "Vervaeke uses expanded E-cognition frameworks to resist brain-bound and purely representational pictures of intelligence. The point is that meaning and mind arise through agent-arena coupling, sociality, practice, and transformation, not isolated symbol manipulation.",
+    "provenance": [
+      "manual-enrichment",
+      "user-curated k4 sheet",
+      "Antoine Buteau Vervaeke summary"
+    ],
+    "source_note_title": "Lessons from Dr. John Vervaeke",
+    "source_note_id": "manual-pod-k4-6e-cognition-2026-07-17",
+    "source_link": "https://www.antoinebuteau.com/lessons-from-dr-john-vervaeke/",
+    "status": "seed-current",
+    "origin_confidence": "provisional",
+    "notes": "Promoted from user-curated k4 row in the POD extraction sheet. Reference hint in sheet pointed to Antoine Buteau summary. Marked provisional because the accessible grounding here is a secondary synthesis source and the exact 6E label is looser than core 4E usage."
+  },
+  {
+    "term": "Absurdism",
+    "slug": "absurdism",
+    "target_language": "plain-english",
+    "translation": "The stance that human beings seek meaning in a reality that offers no final answer, producing an unresolved tension rather than a stable reconciliation.",
+    "origin_background": "Absurdism is strongly associated with Camus and neighboring existential currents, where the mismatch between human longing and the world’s silence becomes central.",
+    "vervaeke_usage": "Vervaeke treats absurdism as one influential modern response to nihilism, but often contrasts it with traditions that offer more transformative or participatory ways of responding to nothingness.",
+    "provenance": [
+      "manual-enrichment",
+      "Joplin transcript review",
+      "John Vervaeke’s Lectern"
+    ],
+    "source_note_title": "Notes on No-Thing: John Vervaeke on Nihilism, the Kyoto School, and the Sacred - 2026-08-04",
+    "source_note_id": "aa6e164790fb4fd4ae3e9a9589ede0bb",
+    "source_link": "https://www.youtube.com/watch?v=lPWDQ4HA-uM",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Approved from the Joplin candidate list for the No-Thing / Kyoto School transcript."
+  },
+  {
+    "term": "Advent of the Sacred",
+    "slug": "advent-of-the-sacred",
+    "target_language": "plain-english",
+    "translation": "The emerging possibility that sacredness can again become a live, philosophically respectable, and transformative reality in human life rather than a discarded premodern leftover.",
+    "origin_background": "The phrase belongs to Vervaeke’s later work on the meaning crisis, post-nihilistic religion, and the recovery of sacredness under modern conditions of disenchantment and fragmentation.",
+    "vervaeke_usage": "Vervaeke uses the advent of the sacred as the positive counterpart to merely diagnosing nihilism: it names the re-emergence of a participatory, reality-disclosing sacredness capable of reorienting culture and persons.",
+    "provenance": [
+      "manual-enrichment",
+      "Joplin transcript review",
+      "John Vervaeke’s Lectern"
+    ],
+    "source_note_title": "Notes on No-Thing: John Vervaeke on Nihilism, the Kyoto School, and the Sacred - 2026-08-04",
+    "source_note_id": "aa6e164790fb4fd4ae3e9a9589ede0bb",
+    "source_link": "https://www.youtube.com/watch?v=lPWDQ4HA-uM",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Approved from the Joplin candidate list for the No-Thing / Kyoto School transcript."
+  },
+  {
+    "term": "Affected",
+    "slug": "affected",
+    "target_language": "plain-english",
+    "translation": "Not merely thought in a detached way, but emotionally, existentially, or bodily touched so that a claim or condition is lived as having weight.",
+    "origin_background": "In philosophical and phenomenological usage, what is affectively charged or affected is not neutral information but something that has begun to grip the person in feeling, care, or vulnerability.",
+    "vervaeke_usage": "In Vervaeke-adjacent discourse, affected points to the fact that nihilism, sacredness, and transformation are not just conceptual matters: they involve the person being moved, burdened, opened, or struck.",
+    "provenance": [
+      "manual-enrichment",
+      "Joplin transcript review",
+      "John Vervaeke’s Lectern"
+    ],
+    "source_note_title": "Notes on No-Thing: John Vervaeke on Nihilism, the Kyoto School, and the Sacred - 2026-08-04",
+    "source_note_id": "aa6e164790fb4fd4ae3e9a9589ede0bb",
+    "source_link": "https://www.youtube.com/watch?v=lPWDQ4HA-uM",
+    "status": "seed-current",
+    "origin_confidence": "provisional",
+    "notes": "Approved from the Joplin candidate list for the No-Thing / Kyoto School transcript. Added as requested even though it is less term-like than most corpus entries."
+  },
+  {
+    "term": "affordance",
+    "slug": "affordance",
+    "target_language": "plain-english",
+    "translation": "A possibility for action that the world offers to a suitably skilled and situated agent.",
+    "origin_background": "The concept comes from ecological psychology, especially J. J. Gibson, and was later taken up in embodied and enactive cognition to show that perception is already action-oriented rather than a neutral inner picture of the world.",
+    "vervaeke_usage": "Vervaeke uses affordances to explain how relevance realization couples cognition to the world: we do not first build a detached model and then act, but directly pick up what the world affords us as agents.",
+    "provenance": [
+      "manual-enrichment",
+      "user-curated k4 sheet",
+      "Awakening from the Meaning Crisis Ep. 10"
+    ],
+    "source_note_title": "Episode 10: Consciousness",
+    "source_note_id": "manual-pod-k4-affordance-2026-07-17",
+    "source_link": "https://www.meaningcrisis.co/episode-10-consciousness/",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k4 row in the POD extraction sheet."
+  },
+  {
+    "term": "agapic love",
+    "slug": "agapic-love",
+    "target_language": "plain-english",
+    "translation": "A creative, person-making love that helps another being become more fully a person, rather than merely consuming them, using them, or cooperating with them.",
+    "origin_background": "The term comes from Greek agape. In Christian and late antique contexts it names a distinctive kind of love associated with unconditional giving, transformation, and participation in an open future rather than possession or exchange.",
+    "vervaeke_usage": "Vervaeke treats agapic love as one of the deepest engines of meaning and transformation: the kind of love that brings about metanoia, reorients salience, and helps persons come into being through participatory care and mutual reflection.",
+    "provenance": [
+      "manual-enrichment",
+      "user-curated k3 sheet",
+      "Awakening from the Meaning Crisis Ep. 16"
+    ],
+    "source_note_title": "Episode 16: Awakening from the Meaning Crisis - Christianity and Agape",
+    "source_note_id": "manual-pod-k3-agapic-love-2026-07-17",
+    "source_link": "https://www.meaningcrisis.co/ep-16-awakening-from-the-meaning-crisis-christianity-and-agape/",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k3 row in the POD extraction sheet. Translation seed hint: from plato include Vervaeke's view. Sheet source: https://docs.google.com/spreadsheets/d/1AlLAZYK3BxUjuyxHPT1GeGtp1ujOxWOtOQS6eFPxxws/edit?gid=0#gid=0"
+  },
+  {
+    "term": "Altered States of Consciousness",
+    "slug": "altered-states-of-consciousness",
+    "target_language": "plain-english",
+    "translation": "States in which awareness, attention, self-experience, or salience are reorganized relative to ordinary waking consciousness.",
+    "origin_background": "The term spans psychology, ritual studies, contemplative traditions, and neuroscience, covering trance, meditation, psychedelics, dream states, and more.",
+    "vervaeke_usage": "Vervaeke explores altered states because they can intensify insight and transformation, but they can also distort salience unless integrated into wiser practices.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k2 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k2-2026-07-16",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k2 row in the POD extraction sheet. Reference snippet: o alter their consciousness? * Why does intelligence need to be conjoined to an altered state of consciousness * Shamanism, and ritual, and the flow state (in the zone). * Psychede"
+  },
+  {
+    "term": "Analytical Philosophy",
+    "slug": "analytical-philosophy",
+    "target_language": "plain-english",
+    "translation": "The broad philosophical stream that emphasizes conceptual clarity, logic, argument analysis, and explicit problem formulation.",
+    "origin_background": "The label usually covers the Anglo-American tradition shaped by logic, language analysis, and formal argument, often contrasted with continental philosophy.",
+    "vervaeke_usage": "Vervaeke often works across the analytic-continental divide, using analytic precision while arguing that existential and phenomenological matters cannot be reduced to formal analysis alone.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "provisional",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet."
+  },
+  {
+    "term": "aporia",
+    "slug": "aporia",
+    "target_language": "plain-english",
+    "translation": "A state of puzzled not-knowing in which your usual assumptions stop working, leaving you disoriented but newly open to deeper questioning and transformation.",
+    "origin_background": "The Greek term aporia originally names impasse, perplexity, or a lack of passage. In Socratic and Platonic contexts it is the productive breakdown that occurs when confident certainty collapses and inquiry becomes more honest.",
+    "vervaeke_usage": "Vervaeke treats aporia as a crucial doorway to wisdom rather than a mere failure state. It interrupts self-deceptive certainty, exposes the limits of the current frame, and prepares the ground for insight, self-transcendence, and reorientation.",
+    "provenance": [
+      "manual-enrichment",
+      "user-curated k3 sheet",
+      "Awakening from the Meaning Crisis Ep. 45",
+      "After Socrates secondary notes"
+    ],
+    "source_note_title": "Episode 45: Awakening from the Meaning Crisis - The Nature of Wisdom",
+    "source_note_id": "manual-pod-k3-aporia-2026-07-17",
+    "source_link": "https://www.meaningcrisis.co/ep-45-awakening-from-the-meaning-crisis-the-nature-of-wisdom/",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k3 row in the POD extraction sheet. Reference supplied in sheet: https://www.antoinebuteau.com/lessons-from-dr-john-vervaeke/ . Sheet source: https://docs.google.com/spreadsheets/d/1AlLAZYK3BxUjuyxHPT1GeGtp1ujOxWOtOQS6eFPxxws/edit?gid=0#gid=0"
+  },
+  {
+    "term": "Authorship of constraints",
+    "slug": "authorship-of-constraints",
+    "target_language": "plain-english",
+    "translation": "The assumption that humans are the sole makers of the norms that bind them. The speakers oppose this by arguing that some real constraints are discovered, not invented.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Axial Age",
+    "slug": "axial-age",
+    "target_language": "plain-english",
+    "translation": "The historical period in which multiple civilizations generated new religious, philosophical, and ethical breakthroughs that still shape us.",
+    "origin_background": "The phrase is associated with Karl Jaspers, who used it for the period roughly 800–300 BCE when Greece, Israel, India, and China produced durable revolutions in human self-understanding.",
+    "vervaeke_usage": "For Vervaeke, the Axial Age is a major source of the practices and worldviews later destabilized in the meaning crisis.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: l are relevant in way people from the bronze age aren’t * Another great change: Axial age Axial Age * 800 BCE - 300 BCE great change * We will find relevant authors from that time"
+  },
+  {
+    "term": "Barfield",
+    "slug": "barfield",
+    "target_language": "plain-english",
+    "translation": "The thinker who argued that changes in language and consciousness reveal deep shifts in how reality is experienced and participated in.",
+    "origin_background": "Owen Barfield is known for work on participation, the evolution of consciousness, and the history of meaning in language and culture.",
+    "vervaeke_usage": "Vervaeke uses Barfield as part of the attempt to recover participatory knowing and to understand how consciousness and meaning mutate historically.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: Sacred Second Self 320 Jung and Individuation 320 Episode 50 - Tillich and Barfield 322 Tillich 322 Non-theism 325 xBarfield 325 ________________ Episode 1 - Introduction https://y"
+  },
+  {
+    "term": "Basho",
+    "slug": "basho",
+    "target_language": "plain-english",
+    "translation": "A term from Nishida often rendered as place or topos: the field or place of no place within which beings, relations, and meaning arise and are held together.",
+    "origin_background": "Basho is a core Nishida term used to rethink metaphysics and experience beyond ordinary object-based ontology. It names a more fundamental place-like field of intelligibility and disclosure.",
+    "vervaeke_usage": "Vervaeke points to basho as one of the Kyoto School’s key conceptual innovations for understanding how reality and meaning can be grounded without falling back into rigid subject-object or natural-supernatural splits.",
+    "provenance": [
+      "manual-enrichment",
+      "Joplin transcript review",
+      "John Vervaeke’s Lectern"
+    ],
+    "source_note_title": "Notes on No-Thing: John Vervaeke on Nihilism, the Kyoto School, and the Sacred - 2026-08-04",
+    "source_note_id": "aa6e164790fb4fd4ae3e9a9589ede0bb",
+    "source_link": "https://www.youtube.com/watch?v=lPWDQ4HA-uM",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Approved from the Joplin candidate list for the No-Thing / Kyoto School transcript."
+  },
+  {
+    "term": "Being vs having mode",
+    "slug": "being-vs-having-mode",
+    "target_language": "plain-english",
+    "translation": "A contrast between two existential stances. The having mode approaches reality as something to possess, control, or accumulate, while the being mode approaches reality through participation, presence, transformation, and contact with what is real.",
+    "origin_background": "The POD notes doc has a dedicated heading 'Existential Modes: Having and Being' under Episode 7, and an earlier extracted glossary sheet summarized this cluster using Erich Fromm’s classic distinction between having and being as a major background source for Vervaeke’s usage.",
+    "vervaeke_usage": "Vervaeke uses the contrast to diagnose modal confusion in modern life: we try to solve existential and spiritual problems in the having mode when they require recovery of the being mode.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "human glossary sheet summary"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-bh-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Added as a major framing contrast in Vervaeke’s account of wisdom, awakening, and modal confusion."
+  },
+  {
+    "term": "Bullshit and lying",
+    "slug": "bullshit-and-lying",
+    "target_language": "plain-english",
+    "translation": "A contrast between deception that still tracks truth enough to hide it and a more dangerous indifference to truth altogether.",
+    "origin_background": "The key modern reference is Harry Frankfurt’s On Bullshit, which argues that bullshit is not identical to lying because it does not care whether things are true or false.",
+    "vervaeke_usage": "Vervaeke uses this distinction to explain why a culture flooded with performative, manipulative, or reality-indifferent speech loses its grip on meaning.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: avior - independent of if true * Beliefs aren’t the only thing driving you Bullshit and lying * Bullshit: Harry Frankfurt On Bullshit * Frankfurt talking about difference lying and"
+  },
+  {
+    "term": "Caring",
+    "slug": "caring",
+    "target_language": "plain-english",
+    "translation": "Not just feeling emotion, but being normatively invested in truth, significance, value, and what matters enough to guide attention and action.",
+    "origin_background": "The background crosses existential philosophy, phenomenology, and virtue-oriented accounts of rationality, where cognition is inseparable from concern and commitment.",
+    "vervaeke_usage": "Vervaeke uses caring to argue that rationality and relevance realization cannot be reduced to cold symbol manipulation; they require value-laden orientation.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "provisional",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Translation seed hint: his definition related to relevance realization Reference snippet: logical manipulation of propositions * Descartes: rationality is caring about the truth on purpose according to normative standards and values and none of that machinery can be fou"
+  },
+  {
+    "term": "Cartesian",
+    "slug": "cartesian",
+    "target_language": "plain-english",
+    "translation": "Belonging to the style of thought associated with Descartes, especially the sharp split between subject and object, inner mind and outer world, or certainty and doubt.",
+    "origin_background": "The term derives from René Descartes and is often used to name the modern philosophical framework that privileges the isolated subject and strict mental-world dualisms.",
+    "vervaeke_usage": "Vervaeke uses Cartesian framing mainly as part of the problem-space of modernity: it helps generate subject-object splits, skepticism, and solipsistic distortions that participatory knowing must overcome.",
+    "provenance": [
+      "manual-enrichment",
+      "Joplin transcript review",
+      "John Vervaeke’s Lectern"
+    ],
+    "source_note_title": "Notes on No-Thing: John Vervaeke on Nihilism, the Kyoto School, and the Sacred - 2026-08-04",
+    "source_note_id": "aa6e164790fb4fd4ae3e9a9589ede0bb",
+    "source_link": "https://www.youtube.com/watch?v=lPWDQ4HA-uM",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Approved from the Joplin candidate list for the No-Thing / Kyoto School transcript. Canonicalized from the note’s lowercase form 'cartesian'."
+  },
+  {
+    "term": "category error",
+    "slug": "category-error",
+    "target_language": "plain-english",
+    "translation": "A mistake where something is treated as if it belongs to the wrong kind of thing or explanatory level.",
+    "origin_background": "The phrase is closely associated with Gilbert Ryle, who used it to show how confusion arises when we force one kind of reality into the wrong conceptual box.",
+    "vervaeke_usage": "Vervaeke repeatedly argues that many modern confusions come from category mistakes—treating existential needs as if they were merely informational, economic, or propositional problems.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet."
+  },
+  {
+    "term": "Choice space",
+    "slug": "choice-space",
+    "target_language": "plain-english",
+    "translation": "The field of possible actions available in a situation. Normativity is described as shaping this space by making some moves feel fitting and others off-key.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Circling",
+    "slug": "circling",
+    "target_language": "plain-english",
+    "translation": "An interpersonal practice of deep real-time attention in which people track present-moment experience, relationship, and mutual disclosure to increase contact with what is actually happening between them.",
+    "origin_background": "Circling comes out of the authentic relating world, especially work associated with Guy Sengstock and related communities. It is not originally a Vervaeke coinage, but it intersects strongly with dialogos, participatory knowing, and collective transformation.",
+    "vervaeke_usage": "Vervaeke treats circling as one of the contemporary practices that can cultivate dialogical presence, reciprocal opening, and deeper contact with self, other, and shared intelligibility.",
+    "provenance": [
+      "manual-enrichment",
+      "user-curated k4 sheet",
+      "Guy Sengstock / Circling secondary source"
+    ],
+    "source_note_title": "John Vervaeke, Circling, and Authentic Relating",
+    "source_note_id": "manual-pod-k4-circling-2026-07-17",
+    "source_link": "https://circlingguide.com/john-vervaeke-awakening-from-the-meaning-crisis-circling-and-authentic-relating/",
+    "status": "seed-current",
+    "origin_confidence": "provisional",
+    "notes": "Promoted from user-curated k4 row in the POD extraction sheet. Translation seed hint: from Guy Senstock. Marked provisional because the accessible grounding used here is a secondary Circling/Vervaeke source rather than a primary transcript page."
+  },
+  {
+    "term": "Cognitive Fluency",
+    "slug": "cognitive-fluency",
+    "target_language": "plain-english",
+    "translation": "The ease with which something is processed by the mind; what feels easier to process often feels truer, more familiar, or more persuasive.",
+    "origin_background": "Cognitive fluency is a well-established idea in psychology and cognitive science, especially in work on judgment, familiarity, and bias.",
+    "vervaeke_usage": "Vervaeke uses it to show that salience and felt plausibility can be manipulated, which helps explain self-deception, ideology, and pseudo-relevance.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: ews * Christianity made claim this kairos found in a particular person Cognitive Fluency * When increase the ease at which people can process information, they come to believe it i"
+  },
+  {
+    "term": "Cognitive Science",
+    "slug": "cognitive-science",
+    "target_language": "plain-english",
+    "translation": "The interdisciplinary study of mind, intelligence, meaning-making, and behavior across psychology, neuroscience, AI, linguistics, philosophy, and related fields.",
+    "origin_background": "Cognitive science emerged in the late 20th century as a cross-disciplinary effort to understand cognition using multiple explanatory tools.",
+    "vervaeke_usage": "Vervaeke uses cognitive science as the modern explanatory framework through which he re-reads wisdom traditions, relevance realization, and the meaning crisis.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k2 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k2-2026-07-16",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k2 row in the POD extraction sheet. Reference snippet: ogies, bring back sapiential (relating to wisdom) pursuit of self-transcendence What is Cognitive Science? * Recent discipline, late 70s * Idea: we have multiple disciplines studyi"
+  },
+  {
+    "term": "Combinatorial Explosion",
+    "slug": "combinatorial-explosion",
+    "target_language": "plain-english",
+    "translation": "The problem that the number of possible options can grow so fast that brute-force search becomes impossible.",
+    "origin_background": "This is a standard idea in AI, computer science, and cognitive science, especially in work on search, problem solving, and bounded intelligence.",
+    "vervaeke_usage": "For Vervaeke, combinatorial explosion helps explain why intelligence depends on relevance realization: we survive by ignoring almost everything and zeroing in on what matters.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: ___________ Episode 27 - Problem Formulation https://youtu.be/9j5O-tnaFzE Combinatorial Explosion * Diagram is misleading because by God’s eye view, but in life we’re not out there"
+  },
+  {
+    "term": "Consciousness",
+    "slug": "consciousness",
+    "target_language": "plain-english",
+    "translation": "The field of lived awareness in which selected aspects of experience become present, salient, and available for coordinated response.",
+    "origin_background": "Consciousness is a central topic in philosophy, psychology, and neuroscience, with competing models ranging from phenomenology to global workspace and integrated information theories.",
+    "vervaeke_usage": "Vervaeke treats consciousness as deeply tied to relevance, salience, insight, and self-transcendence rather than as a detached inner spotlight alone.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k2 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k2-2026-07-16",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k2 row in the POD extraction sheet. Reference snippet: eaning, wisdom and self-transcendence * Why do human beings seek to alter their consciousness? * Why does intelligence need to be conjoined to an altered state of consciousness * S"
+  },
+  {
+    "term": "Continental Philosophy",
+    "slug": "continental-philosophy",
+    "target_language": "plain-english",
+    "translation": "The broad modern European philosophical stream that emphasizes history, interpretation, embodiment, existence, culture, and lived experience.",
+    "origin_background": "The label is retrospective and somewhat messy, usually grouping figures such as Hegel, Nietzsche, Husserl, Heidegger, and their descendants in contrast to analytic philosophy.",
+    "vervaeke_usage": "This stream supplies many of the existential and phenomenological resources Vervaeke draws on when he discusses meaning, selfhood, and world-disclosure.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "provisional",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet."
+  },
+  {
+    "term": "Corbin and Persian Sufism",
+    "slug": "corbin-and-persian-sufism",
+    "target_language": "plain-english",
+    "translation": "The line of thought, associated with Henry Corbin’s reading of Persian Sufism, that treats spiritual imagination as a real mode of world-disclosure rather than fantasy.",
+    "origin_background": "Henry Corbin’s studies of Persian Islamic mysticism and the imaginal world are the key background here.",
+    "vervaeke_usage": "Vervaeke uses Corbin and Persian Sufism to explore the imaginal, symbolic, and angelic dimensions of transformation without reducing them to mere subjective fiction.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: vine Double 307 Heidegger and Physis 307 Narrative and Teleology 308 Corbin and Persian Sufism 310 Corbin, Gnosis and the Imaginal 310 The Symbol of the Angel and the Divine Double"
+  },
+  {
+    "term": "Cultivating character",
+    "slug": "cultivating-character",
+    "target_language": "plain-english",
+    "translation": "The disciplined shaping of habit, perception, desire, and action so a person becomes better fitted for wisdom and good judgment.",
+    "origin_background": "The background is Aristotelian virtue ethics, where character is not fixed temperament but something trained through practice, habituation, and exemplars.",
+    "vervaeke_usage": "Vervaeke links character cultivation to cognitive and existential development: wisdom requires transforming how one is, not merely what one knows.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Translation seed hint: re: Aristotle Reference snippet: le -> virtual engine * Dynamical system theory lays out the virtual engine Aristotle and cultivating character * Interested in our development * How does wisdom and meaning develop"
+  },
+  {
+    "term": "Culture shock",
+    "slug": "culture-shock",
+    "target_language": "plain-english",
+    "translation": "The disorientation that comes when one’s familiar cues for being known and situated break down. It becomes an existential metaphor here for modernity itself.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Curiosity",
+    "slug": "curiosity",
+    "target_language": "plain-english",
+    "translation": "The desire to acquire new bits of information within a stable frame. In the discussion it becomes problematic when it degenerates into consumption without existential openness.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Dialogos",
+    "slug": "dialogos",
+    "target_language": "plain-english",
+    "translation": "Dialogue understood not just as two people exchanging remarks, but as a shared movement of meaning or logos that can emerge through participants.",
+    "origin_background": "Comes from the Greek dialogos, commonly parsed via dia meaning through and logos meaning word, reason, or account. This is a provisional seed note: it captures the broad etymological and Bohm or Vervaeke-friendly contrast with a thin mere-discussion reading, but it should be tightened against a primary Vervaeke source later.",
+    "vervaeke_usage": "Useful for the corpus because Vervaeke often distinguishes transformative, participatory dialogue from mere debate or information exchange.",
+    "provenance": [
+      "seeded-from-user-request",
+      "related transcript context"
+    ],
+    "source_note_title": "User-requested seed addition",
+    "source_note_id": "",
+    "source_link": "",
+    "status": "seed-candidate",
+    "origin_confidence": "provisional",
+    "notes": "Flagged as provisional pending a cleaner direct Vervaeke citation."
+  },
+  {
+    "term": "Distributed cognition",
+    "slug": "distributed-cognition",
+    "target_language": "plain-english",
+    "translation": "Cognition that is spread across people, tools, symbols, and environments rather than located only inside one individual head.",
+    "origin_background": "Distributed cognition is a recognized framework in cognitive science and anthropology, especially associated with Edwin Hutchins and related work.",
+    "vervaeke_usage": "Vervaeke uses it to explain how culture, ritual, literacy, and psychotechnologies network minds together and amplify intelligence.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: hanced social network for dealing with it. * Cognition is participatory - participate in distributed cognition. Large networks of cognition. * Culture networked brains together. *"
+  },
+  {
+    "term": "Distributed Flow State",
+    "slug": "distributed-flow-state",
+    "target_language": "plain-english",
+    "translation": "A shared flow state that arises between people when their attention, trust, and mutual attunement become coordinated enough for the group to think and discover together better than any member could alone.",
+    "origin_background": "The idea builds on flow theory, distributed cognition, and dialogical philosophy. Instead of flow occurring only within one person acting in an arena, the relevant fit and intelligence emerge across multiple people as a living dynamical system.",
+    "vervaeke_usage": "Vervaeke uses distributed flow state to describe what can happen in genuine dialogos: the logos seems to take on a life of its own, participants access collective intelligence, and the encounter can afford reverence and self-transcendence.",
+    "provenance": [
+      "manual-enrichment",
+      "user-curated k3 sheet",
+      "Dialogos interview secondary notes"
+    ],
+    "source_note_title": "Dialogos, Wisdom and Science with John Vervaeke",
+    "source_note_id": "manual-pod-k3-distributed-flow-state-2026-07-17",
+    "source_link": "https://tiagovf.com/posts/podcast-dialogos-wisdom-and-science-with-john-vervaeke",
+    "status": "seed-current",
+    "origin_confidence": "provisional",
+    "notes": "Promoted from user-curated k3 row in the POD extraction sheet. Sheet row pointed to Instagram reel https://www.instagram.com/reels/DarQA1wPx2g/ . Marked provisional because the best accessible grounding here is a secondary transcript-style summary of the interview claim rather than a full first-party transcript page. Sheet source: https://docs.google.com/spreadsheets/d/1AlLAZYK3BxUjuyxHPT1GeGtp1ujOxWOtOQS6eFPxxws/edit?gid=0#gid=0"
+  },
+  {
+    "term": "Domicide",
+    "slug": "domicide",
+    "target_language": "plain-english",
+    "translation": "The destruction of home in the deep sense: not just a house lost, but a world of belonging, familiarity, and existential orientation being broken.",
+    "origin_background": "The term is used in architecture, conflict studies, and phenomenology-adjacent work to describe the devastation caused when home is destroyed as a lived world, not just as property.",
+    "vervaeke_usage": "In a meaning-crisis frame, domicide names what happens when the structures that let people feel at home in reality are progressively shattered.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "provisional",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet."
+  },
+  {
+    "term": "Doomscrolling",
+    "slug": "doomscrolling",
+    "target_language": "plain-english",
+    "translation": "A compulsive form of digital consumption organized by narrow, super-salient inputs and immediate reward. It exemplifies modernity’s tendency toward control, fragmentation, and denatured attention.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "ecology of practices",
+    "slug": "ecology-of-practices",
+    "target_language": "plain-english",
+    "translation": "A set of complementary practices that correct, challenge, and strengthen one another so that transformation is sustainable instead of one-sided or self-deceptive.",
+    "origin_background": "The phrase draws on ecological thinking and practice theory: the point is that no single technique is enough. Different practices form a living system of checks, balances, and mutual enhancement.",
+    "vervaeke_usage": "Vervaeke uses an ecology of practices as the practical answer to the meaning crisis: meditation, contemplation, dialogos, movement, reading, and other disciplines should work together so that growth is real rather than performative or lopsided.",
+    "provenance": [
+      "manual-enrichment",
+      "user-curated k4 sheet",
+      "The Lectern"
+    ],
+    "source_note_title": "Why You Need An Ecology of Practices",
+    "source_note_id": "manual-pod-k4-ecology-practices-2026-07-17",
+    "source_link": "https://lectern.johnvervaeke.com/insights/why-you-need-an-ecology-of-practices",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k4 row in the POD extraction sheet."
+  },
+  {
+    "term": "Efficiency-Resiliency Tradeoffs",
+    "slug": "efficiency-resiliency-tradeoffs",
+    "target_language": "plain-english",
+    "translation": "The tension between systems optimized for speed and efficiency and systems robust enough to survive surprise, breakdown, and change.",
+    "origin_background": "This tradeoff appears widely in systems theory, ecology, engineering, and adaptive cognition, where optimization can create brittleness.",
+    "vervaeke_usage": "Vervaeke uses this especially in relevance-realization contexts to show why wisdom cannot be equated with narrow optimization; it also needs flexibility and resilience.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k2 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k2-2026-07-16",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k2 row in the POD extraction sheet. Translation seed hint: specifically RR related Reference snippet: nctional sense of connectedness that affords wisdom, self-transcendence, etc. Efficiency-Resiliency Tradeoffs * Initially the machinery of RR has to be internal to an embodied embe"
+  },
+  {
+    "term": "Embedded cognition",
+    "slug": "embedded-cognition",
+    "target_language": "plain-english",
+    "translation": "The idea that thinking is inseparable from the environment and niche in which an organism is acting; cognition is shaped by worldly scaffolds, not just inner states.",
+    "origin_background": "The embedded strand of post-cognitivist cognitive science stresses organism-environment coupling and problem solving in real situations. It is part of the broader 4E family rather than a doctrine with one single canonical founding text.",
+    "vervaeke_usage": "This matters for Vervaeke whenever cognition is treated as world-involving and context-sensitive rather than sealed inside a private inner theater.",
+    "provenance": [
+      "manual-enrichment",
+      "4e-cogsci-background"
+    ],
+    "source_note_title": "Manual corpus enrichment — 4E cognitive science background",
+    "source_note_id": "manual-4p-4e-2026-07-15",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "provisional",
+    "notes": "Added for the 4E cluster; origin background is intentionally broader than a one-paper citation."
+  },
+  {
+    "term": "Embodied cognition",
+    "slug": "embodied-cognition",
+    "target_language": "plain-english",
+    "translation": "The idea that cognition is shaped by the body’s sensorimotor capacities, not just by abstract computation inside the brain.",
+    "origin_background": "Embodied approaches push back against a purely disembodied view of mind. A major landmark in the later history is Varela, Thompson, and Rosch’s The Embodied Mind (1991), though the broader background also draws from phenomenology and ecological psychology.",
+    "vervaeke_usage": "Vervaeke leans on this when he treats intelligence as inseparable from skill, salience, and situated action rather than as mere manipulation of detached propositions.",
+    "provenance": [
+      "manual-enrichment",
+      "4e-cogsci-background"
+    ],
+    "source_note_title": "Manual corpus enrichment — 4E cognitive science background",
+    "source_note_id": "manual-4p-4e-2026-07-15",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Added for the 4E cluster."
+  },
+  {
+    "term": "Embodied/Embedded",
+    "slug": "embodied-embedded",
+    "target_language": "plain-english",
+    "translation": "A way of thinking that treats cognition as inseparable from body, environment, and ongoing interaction rather than as disembodied symbol manipulation.",
+    "origin_background": "The phrase belongs to the broader 4E family in cognitive science, especially embodied and embedded approaches that reject purely brain-bound accounts of mind.",
+    "vervaeke_usage": "Vervaeke uses embodied/embedded framing to explain how relevance realization emerges from active coupling between organism and world.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: ly logistically shapes the sensory motor loop. ________________ Episode 31 - Embodied/Embedded Relevance Realization as Dynamical-Development General Intelligence https://youtu.be/"
+  },
+  {
+    "term": "Enactive cognition",
+    "slug": "enactive-cognition",
+    "target_language": "plain-english",
+    "translation": "The view that cognition is not passive mirroring but active sense-making: organisms bring forth meaningful worlds through embodied interaction.",
+    "origin_background": "The enactive approach is strongly associated with Francisco Varela, Evan Thompson, and Eleanor Rosch, especially The Embodied Mind (1991), where cognition is framed as embodied action and world-enacting sense-making.",
+    "vervaeke_usage": "This is one of the clearest background lineages for Vervaeke’s talk about relevance realization, participatory knowing, and the co-shaping of self and world.",
+    "provenance": [
+      "manual-enrichment",
+      "4e-cogsci-background"
+    ],
+    "source_note_title": "Manual corpus enrichment — 4E cognitive science background",
+    "source_note_id": "manual-4p-4e-2026-07-15",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Added for the 4E cluster."
+  },
+  {
+    "term": "Enactment",
+    "slug": "enactment",
+    "target_language": "plain-english",
+    "translation": "The lived, embodied realization of a stance or pattern rather than merely talking about it. The speakers repeatedly care about what a mode of speech is doing, not just what it states.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Epistemic",
+    "slug": "epistemic",
+    "target_language": "plain-english",
+    "translation": "Having to do with knowledge, justification, or understanding. An epistemic question asks what can be known and how, not yet what ought to matter.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "essentialism",
+    "slug": "essentialism",
+    "target_language": "plain-english",
+    "translation": "The habit of assuming there is a fixed inner essence that fully defines what a thing really is, instead of understanding it through context, function, history, and relation.",
+    "origin_background": "Essentialism is a long-running philosophical habit of explanation, but in cognitive science and analytic philosophy it is often criticized as a misleading shortcut that hides complexity behind an imagined core nature. Vervaeke elsewhere discusses the 'essentialism heuristic' as part of how humans simplify an overwhelmingly complex world.",
+    "vervaeke_usage": "Vervaeke uses essentialism as something to outgrow when it distorts relevance realization. It names the temptation to treat categories and identities as if they had timeless inner cores, when wiser cognition tracks patterns, affordances, and developmental relations instead.",
+    "provenance": [
+      "manual-enrichment",
+      "user-curated k3 sheet",
+      "Jim Rutt Show Part 4"
+    ],
+    "source_note_title": "Jim Rutt Show EP146: John Vervaeke Part 4",
+    "source_note_id": "manual-pod-k3-essentialism-2026-07-17",
+    "source_link": "https://jimrutt.substack.com/p/ep146-john-vervaeke-part-4-awakening-bb2",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k3 row in the POD extraction sheet. Translation seed hint: include Vervaeke's view. Sheet source: https://docs.google.com/spreadsheets/d/1AlLAZYK3BxUjuyxHPT1GeGtp1ujOxWOtOQS6eFPxxws/edit?gid=0#gid=0"
+  },
+  {
+    "term": "Eudaimonia",
+    "slug": "eudaimonia",
+    "target_language": "plain-english",
+    "translation": "Deep flourishing or living well: not just feeling good, but having one’s life shaped by an increasingly good spirit, meaningful orientation, and fitting participation in reality.",
+    "origin_background": "Eudaimonia is the classical Greek ideal of flourishing, especially in Aristotle, though the term has broader ethical and spiritual resonances than simple happiness.",
+    "vervaeke_usage": "Vervaeke uses eudaimonia to point beyond hedonic satisfaction toward resilient flourishing rooted in wisdom, reality contact, and the cultivation of a good living spirit.",
+    "provenance": [
+      "manual-enrichment",
+      "Joplin transcript review",
+      "John Vervaeke’s Lectern"
+    ],
+    "source_note_title": "Notes on No-Thing: John Vervaeke on Nihilism, the Kyoto School, and the Sacred - 2026-08-04",
+    "source_note_id": "aa6e164790fb4fd4ae3e9a9589ede0bb",
+    "source_link": "https://www.youtube.com/watch?v=lPWDQ4HA-uM",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Approved from the Joplin candidate list for the No-Thing / Kyoto School transcript. Canonicalized from the note’s spelling 'eudemonia'."
+  },
+  {
+    "term": "Exaptation",
+    "slug": "exaptation",
+    "target_language": "plain-english",
+    "translation": "Using an ability or structure that evolved for one role to serve a new role it was not originally built for.",
+    "origin_background": "The term comes from evolutionary biology, especially Stephen Jay Gould and Elisabeth Vrba, as an alternative to overly adaptationist explanations.",
+    "vervaeke_usage": "Vervaeke uses exaptation to explain how human cognitive capacities can be repurposed into ritual, shamanic, symbolic, and psychotechnological developments.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: ourself be in the hands of other people * Having tremendous impact on cognition. * Exaptation: * Originally from biology Micahel Anderson: brain operates * Exaptation: using tongue"
+  },
+  {
+    "term": "Existential Modes: Having and Being",
+    "slug": "existential-modes-having-and-being",
+    "target_language": "plain-english",
+    "translation": "Two ways of existing: one centered on possession and control, the other on presence, participation, and transformation.",
+    "origin_background": "The modern background is strongly associated with Erich Fromm’s distinction between having and being, though Vervaeke integrates it into a broader awakening and wisdom framework.",
+    "vervaeke_usage": "Vervaeke uses this contrast to show how modern people mis-handle existential problems by trying to solve them in the having mode rather than entering the being mode.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: of power and prosperity. Never saw anything distressing. Everything he wanted. Existential Modes: Having and Being * Myths: attempts to engage with perennial ongoing patterns: * Pa"
+  },
+  {
+    "term": "Existentialism",
+    "slug": "existentialism",
+    "target_language": "plain-english",
+    "translation": "The modern philosophical movement that foregrounds existence, freedom, anxiety, responsibility, and meaning in the face of finitude, contingency, and possible absurdity.",
+    "origin_background": "Existentialism gathers thinkers such as Kierkegaard, Nietzsche, Sartre, Camus, and others around the problem of what it means to live meaningfully without easy metaphysical guarantees.",
+    "vervaeke_usage": "Vervaeke treats existentialism as an important but incomplete response to nihilism, often contrasting it with the Kyoto School’s deeper transformation of nothingness and sacredness.",
+    "provenance": [
+      "manual-enrichment",
+      "Joplin transcript review",
+      "John Vervaeke’s Lectern"
+    ],
+    "source_note_title": "Notes on No-Thing: John Vervaeke on Nihilism, the Kyoto School, and the Sacred - 2026-08-04",
+    "source_note_id": "aa6e164790fb4fd4ae3e9a9589ede0bb",
+    "source_link": "https://www.youtube.com/watch?v=lPWDQ4HA-uM",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Approved from the Joplin candidate list for the No-Thing / Kyoto School transcript. Canonicalized from the note’s combined label 'existentialist philosophy / existentialism'."
+  },
+  {
+    "term": "Extended cognition",
+    "slug": "extended-cognition",
+    "target_language": "plain-english",
+    "translation": "The claim that cognitive processes can sometimes extend beyond the skull into reliable external supports such as tools, symbols, notebooks, or other scaffolds.",
+    "origin_background": "This strand is strongly linked to Andy Clark and David Chalmers’s paper The Extended Mind (1998), which argued that under the right conditions external structures can count as part of a cognitive process rather than as mere aids to it.",
+    "vervaeke_usage": "Even when Vervaeke is not explicitly arguing for the strongest extended-mind thesis, the background matters because his framework treats cognition as scaffolded by practices, environments, and cultural machinery rather than just by inner representation.",
+    "provenance": [
+      "manual-enrichment",
+      "4e-cogsci-background"
+    ],
+    "source_note_title": "Manual corpus enrichment — 4E cognitive science background",
+    "source_note_id": "manual-4p-4e-2026-07-15",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Added for the 4E cluster."
+  },
+  {
+    "term": "Fact-value economy",
+    "slug": "fact-value-economy",
+    "target_language": "plain-english",
+    "translation": "The structured split that treats facts as objective and values as somehow secondary, private, or nonreal, thereby reshaping how meaning and justification are distributed across experience.",
+    "origin_background": "Modern philosophy often distinguishes fact from value, but critics argue that this division can become a deep cultural framework that hollows out meaning and hides the normative commitments already present in reasoning.",
+    "vervaeke_usage": "In Vervaeke-adjacent critique, the fact-value economy names part of modernity’s inherited framing: people continue to trust a conceptual split that undermines the possibility of objective significance, sacredness, or participatory meaning.",
+    "provenance": [
+      "manual-enrichment",
+      "Joplin transcript review",
+      "John Vervaeke’s Lectern"
+    ],
+    "source_note_title": "Notes on No-Thing: John Vervaeke on Nihilism, the Kyoto School, and the Sacred - 2026-08-04",
+    "source_note_id": "aa6e164790fb4fd4ae3e9a9589ede0bb",
+    "source_link": "https://www.youtube.com/watch?v=lPWDQ4HA-uM",
+    "status": "seed-current",
+    "origin_confidence": "provisional",
+    "notes": "Approved from the Joplin candidate list for the No-Thing / Kyoto School transcript. Canonicalized from the note’s phrasing 'fact valued economy'."
+  },
+  {
+    "term": "Finitude",
+    "slug": "finitude",
+    "target_language": "plain-english",
+    "translation": "The condition of being limited, vulnerable, mortal, and bounded rather than infinite, self-sufficient, or complete.",
+    "origin_background": "Finitude is a major theme in existential and phenomenological philosophy, where human limitation is treated not as a defect to be ignored but as a basic structure of human existence.",
+    "vervaeke_usage": "Vervaeke uses finitude in connection with failure, mortality, and the need for practices and meanings that help human beings respond well to the limits built into our condition.",
+    "provenance": [
+      "manual-enrichment",
+      "Joplin transcript review",
+      "John Vervaeke’s Lectern"
+    ],
+    "source_note_title": "Notes on No-Thing: John Vervaeke on Nihilism, the Kyoto School, and the Sacred - 2026-08-04",
+    "source_note_id": "aa6e164790fb4fd4ae3e9a9589ede0bb",
+    "source_link": "https://www.youtube.com/watch?v=lPWDQ4HA-uM",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Approved from the Joplin candidate list for the No-Thing / Kyoto School transcript."
+  },
+  {
+    "term": "Flow state",
+    "slug": "flow-state",
+    "target_language": "plain-english",
+    "translation": "A state of absorbed, highly skilled engagement in which attention, action, and feedback lock together so tightly that performance feels fluid and self-forgetting.",
+    "origin_background": "The term is most associated with Mihaly Csikszentmihalyi and modern psychology of optimal experience.",
+    "vervaeke_usage": "Vervaeke treats flow as evidence that intelligence is not just detached calculation; it involves a dynamically tuned fit between agent and arena.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: Csíkszentmihályi - conjoined to an altered state of consciousness * Shamanism, and ritual, and the flow state (in the zone). * Psychedelic experiences. * Mystical experiences that"
+  },
+  {
+    "term": "Global Workspace Theory",
+    "slug": "global-workspace-theory",
+    "target_language": "plain-english",
+    "translation": "The theory that consciousness functions like a limited workspace where selected information becomes globally available to many mental processes at once.",
+    "origin_background": "Global Workspace Theory is associated especially with Bernard Baars and later neuroscientific developments by Stanislas Dehaene and others.",
+    "vervaeke_usage": "Vervaeke uses it as one explanatory layer for consciousness while arguing that consciousness must also be connected to salience, insight, and relevance realization.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: ng is the goal here * Work on consciousness points to why C is valuable Global Workspace Theory * C functions like the desktop of a computer * Have desktop and files, can activate"
+  },
+  {
+    "term": "Gnosis",
+    "slug": "gnosis",
+    "target_language": "plain-english",
+    "translation": "Transformative knowing by deep realization or awakening, not just by holding correct propositions.",
+    "origin_background": "The Greek gnosis means knowledge, but in late antique religious and philosophical contexts it came to mean salvific or spiritually transformative knowing.",
+    "vervaeke_usage": "Vervaeke uses gnosis to contrast existentially transformative insight with mere belief, information, or doctrinal possession.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet."
+  },
+  {
+    "term": "Hegel",
+    "slug": "hegel",
+    "target_language": "plain-english",
+    "translation": "The philosopher who saw mind, history, and culture as unfolding through dynamic developmental patterns rather than static essences.",
+    "origin_background": "G. W. F. Hegel is the great system-builder of German Idealism, known for dialectical development, Geist, and historical self-unfolding.",
+    "vervaeke_usage": "Vervaeke uses Hegel both as a powerful developmental thinker and as part of the story of how religious patterns can be secularized into totalizing ideological systems.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: ndence emeshed in a will to power - dangerous ________________ Episode 24 - Hegel https://youtu.be/6pwBgL0BbJ0 * Line from Kant to Hegel * Kant: reality was the"
+  },
+  {
+    "term": "Hegelian dialectic",
+    "slug": "hegelian-dialectic",
+    "target_language": "plain-english",
+    "translation": "A developmental pattern in which tensions and contradictions drive transformation toward more integrated forms of thought, selfhood, or history.",
+    "origin_background": "Though the slogan “thesis-antithesis-synthesis” oversimplifies Hegel, dialectic in Hegel does name a dynamic of negation, development, and reintegration.",
+    "vervaeke_usage": "Vervaeke uses Hegelian dialectic to think about historical and cognitive development while also warning how grand totalizing systems can turn pseudo-religious and dangerous.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k2 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k2-2026-07-16",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k2 row in the POD extraction sheet. Translation seed hint: Thesis / antithesis / Synthesis Reference snippet: gs that were confused together get differentiated apart and get reintegrated. Thesis / antithesis / Synthesis * Hegel thought saw internal development of Geist like a living thing"
+  },
+  {
+    "term": "Heidegger",
+    "slug": "heidegger",
+    "target_language": "plain-english",
+    "translation": "The philosopher who analyzed human beings as already involved in a meaningful world before detached theory shows up.",
+    "origin_background": "Martin Heidegger reworked phenomenology around being-in-the-world, world-disclosure, care, and the critique of forgetfulness of Being.",
+    "vervaeke_usage": "Vervaeke draws on Heidegger for the idea that meaning is first lived and enacted, not merely represented, and that modernity risks profound forgetfulness of being.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: of enlightenment 294 Prophets of the Meaning Crisis 295 Husserl 296 Heidegger 297 Episode 47 - Heidegger 299 Avens 304 Forgetfulness 305 Episode 48 - Corbin and the Divine Double 3"
+  },
+  {
+    "term": "Henosis",
+    "slug": "henosis",
+    "target_language": "plain-english",
+    "translation": "A movement of unification or gathering into deeper oneness. In this discussion it is paired with timing and self-transcendence rather than mere conceptual agreement.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Horizontalism",
+    "slug": "horizontalism",
+    "target_language": "plain-english",
+    "translation": "A flattened worldview in which everything becomes just one perspective among many, with no meaningful sense of higher or deeper orientation.",
+    "origin_background": "Used here as a contrast term rather than a canonical historical label. It names what Vervaeke thinks happens when postmodern critique rejects fake verticality but leaves only a flat field of perspectives and power struggles.",
+    "vervaeke_usage": "The note uses it for the absurdity of reducing value to private possession, identity, or opinion without explaining why some things still strike us as better or worse.",
+    "provenance": [
+      "transcript-expansion",
+      "John Vervaeke and Guy Sengstock Why Modernity Can't See the Sacred Anymore - 2026-07-13"
+    ],
+    "source_note_title": "John Vervaeke and Guy Sengstock Why Modernity Can't See the Sacred Anymore - 2026-07-13",
+    "source_note_id": "d7dad7bdf88149ac87c053ee0f800530",
+    "source_link": "[:/d7dad7bdf88149ac87c053ee0f800530]",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Added from the top-of-note clarification, not from the original Anki deck."
+  },
+  {
+    "term": "Husserl",
+    "slug": "husserl",
+    "target_language": "plain-english",
+    "translation": "The philosopher who tried to recover careful attention to how things are given in experience before theoretical abstractions distort them.",
+    "origin_background": "Edmund Husserl founded phenomenology and deeply influenced Heidegger and later continental philosophy through his analyses of intentionality, evidence, and lived experience.",
+    "vervaeke_usage": "Vervaeke uses Husserl as part of the line of thinkers trying to recover direct contact with meaning, world, and consciousness beyond reductive objectivism.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: 93 Wise cultivation of enlightenment 294 Prophets of the Meaning Crisis 295 Husserl 296 Heidegger 297 Episode 47 - Heidegger 299 Avens 304 Forgetfulness 305 Episode 48 - Corbin and"
+  },
+  {
+    "term": "Hyper-salience",
+    "slug": "hyper-salience",
+    "target_language": "plain-english",
+    "translation": "An exaggerated form of attention-capture in which some stimuli dominate awareness at the expense of depth or balance. Doomscrolling is described as exploiting this condition.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Hypertrophy",
+    "slug": "hypertrophy",
+    "target_language": "plain-english",
+    "translation": "An overdevelopment of one capacity at the expense of others. In this context, the capacity for fast, narrow, controllable input grows while broader embodied participation withers.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Information Processing",
+    "slug": "information-processing",
+    "target_language": "plain-english",
+    "translation": "The treatment of cognition as the handling, transformation, storage, and transmission of information.",
+    "origin_background": "Information processing became a dominant paradigm in cognitive science and computer science during the cognitive revolution.",
+    "vervaeke_usage": "Vervaeke uses the framework seriously but critically, arguing that information processing alone cannot explain salience, caring, participation, or wisdom.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k2 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k2-2026-07-16",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k2 row in the POD extraction sheet. Reference snippet: Start to invent new things, new psycho-technologies - standardized way of doing information processing that improves and enhances your cognition by linking brains together - your b"
+  },
+  {
+    "term": "Insight",
+    "slug": "insight",
+    "target_language": "plain-english",
+    "translation": "A restructuring of how a problem, situation, or self is seen, so that a previously blocked possibility becomes suddenly intelligible.",
+    "origin_background": "Insight has roots in Gestalt psychology, problem-solving research, contemplative traditions, and therapeutic transformation.",
+    "vervaeke_usage": "Vervaeke treats insight as a paradigm case of relevance realization because it changes salience, self-understanding, and the space of possible action all at once.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: relationship * Therapy: trying to recover these lost kinds of knowing. Kind of insight needed. Transformation not of your beliefs but how you see things, your sense of self, sense"
+  },
+  {
+    "term": "Instrumentalism",
+    "slug": "instrumentalism",
+    "target_language": "plain-english",
+    "translation": "An attitude that treats things mainly as tools for achieving control or efficiency. The speakers criticize it for reducing consciousness and truth to manipulable means.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Intelligence",
+    "slug": "intelligence",
+    "target_language": "plain-english",
+    "translation": "The capacity to respond adaptively, relevantly, and insightfully to complex situations rather than merely follow fixed procedures.",
+    "origin_background": "Standard accounts of intelligence range from psychometrics to AI and cognitive science, but many reduce it to abstract problem-solving or computational power.",
+    "vervaeke_usage": "Vervaeke treats intelligence as inseparable from relevance realization: to be intelligent is to zero in on what matters under real-world constraints.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k2 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k2-2026-07-16",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k2 row in the POD extraction sheet. Translation seed hint: from a The Science of Cognition perspective Reference snippet: een the disciplines that addresses equivocation, fragmentation, and ignorance The Science of Cognition: Intelligence * Faculty in us for core meaning capacity = intelligence, makes"
+  },
+  {
+    "term": "Intelligibility",
+    "slug": "intelligibility",
+    "target_language": "plain-english",
+    "translation": "The quality of being understandable or making sense. In the discussion it is treated as more fundamental than mere data because it concerns how reality becomes meaningful to mind.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Interlocutor",
+    "slug": "interlocutor",
+    "target_language": "plain-english",
+    "translation": "A participant in dialogue: someone with whom one genuinely thinks, questions, and is transformed rather than merely exchanges information or arguments.",
+    "origin_background": "The term is standard in philosophy and dialogue theory, but it takes on more weight in traditions that treat conversation as a mode of shared inquiry rather than a mere debate format.",
+    "vervaeke_usage": "Vervaeke often treats interlocutors as dialogical partners whose difference matters, because meaning emerges through real encounter rather than isolated monologue.",
+    "provenance": [
+      "manual-enrichment",
+      "Joplin transcript review",
+      "John Vervaeke’s Lectern"
+    ],
+    "source_note_title": "Notes on No-Thing: John Vervaeke on Nihilism, the Kyoto School, and the Sacred - 2026-08-04",
+    "source_note_id": "aa6e164790fb4fd4ae3e9a9589ede0bb",
+    "source_link": "https://www.youtube.com/watch?v=lPWDQ4HA-uM",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Approved from the Joplin candidate list for the No-Thing / Kyoto School transcript."
+  },
+  {
+    "term": "Kairos",
+    "slug": "kairos",
+    "target_language": "plain-english",
+    "translation": "The ripe or opportune moment rather than abstract clock time. It names the right timing in which transformation or insight becomes possible.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Kenosis",
+    "slug": "kenosis",
+    "target_language": "plain-english",
+    "translation": "A self-emptying or relinquishing of defensive self-possession. It points to the vulnerability needed for genuine transformation and receptivity.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Kyoto School",
+    "slug": "kyoto-school",
+    "target_language": "plain-english",
+    "translation": "The modern Japanese philosophical movement that brought Zen and related Buddhist insights into deep dialogue with Western philosophy in order to rethink selfhood, nothingness, religion, and modernity.",
+    "origin_background": "The Kyoto School centers on thinkers such as Nishida, Nishitani, and Tanabe, and is historically important for cross-cultural philosophy, philosophy of religion, and responses to nihilism.",
+    "vervaeke_usage": "Vervaeke uses the Kyoto School as a major dialogical partner for moving beyond the modern Western framing of nihilism, especially by treating nothingness as transformative and religiously significant rather than merely void or negation.",
+    "provenance": [
+      "manual-enrichment",
+      "Joplin transcript review",
+      "John Vervaeke’s Lectern"
+    ],
+    "source_note_title": "Notes on No-Thing: John Vervaeke on Nihilism, the Kyoto School, and the Sacred - 2026-08-04",
+    "source_note_id": "aa6e164790fb4fd4ae3e9a9589ede0bb",
+    "source_link": "https://www.youtube.com/watch?v=lPWDQ4HA-uM",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Approved from the Joplin candidate list for the No-Thing / Kyoto School transcript."
+  },
+  {
+    "term": "Lectio Divina",
+    "slug": "lectio-divina",
+    "target_language": "plain-english",
+    "translation": "A contemplative way of reading in which a text is not mined just for information but engaged so that it can reshape attention, understanding, and being.",
+    "origin_background": "Lectio divina is a traditional Christian monastic practice built around slow, prayerful, transformative reading rather than fast information extraction.",
+    "vervaeke_usage": "Vervaeke uses lectio divina as an example of reading as spiritual-cognitive practice: the point is to let the text 'read you' and participate in transformation, not merely to accumulate propositions.",
+    "provenance": [
+      "manual-enrichment",
+      "user-curated k4 sheet",
+      "John Vervaeke meditation lesson"
+    ],
+    "source_note_title": "Meditating with John Vervaeke - Lesson 11: Lectio Divina",
+    "source_note_id": "manual-pod-k4-lectio-divina-2026-07-17",
+    "source_link": "https://www.youtube.com/watch?v=j_dUgJCja48",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k4 row in the POD extraction sheet."
+  },
+  {
+    "term": "Liminal",
+    "slug": "liminal",
+    "target_language": "plain-english",
+    "translation": "Pertaining to a threshold or in-between state where ordinary identity and structure are loosened. Liminal spaces can make transformation possible because they unsettle what normally feels fixed.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Logos",
+    "slug": "logos",
+    "target_language": "plain-english",
+    "translation": "A rich Greek term for reason, order, meaning, and articulate disclosure. The speakers use it to name a shared space of truth-bearing dialogue that is discovered rather than manufactured.",
+    "origin_background": "A densely layered Greek term spanning word, reason, account, pattern, and intelligible order. Philosophical and theological traditions load it with different emphases, which is part of why Vervaeke likes it.",
+    "vervaeke_usage": "He uses it to suggest a shared truth-bearing space of meaning and articulation that is discovered and participated in, not merely manufactured.",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "provisional",
+    "notes": ""
+  },
+  {
+    "term": "Machinery of Insight",
+    "slug": "machinery-of-insight",
+    "target_language": "plain-english",
+    "translation": "The cognitive, affective, and sometimes altered-state processes by which a person suddenly reconfigures a problem or world and sees what matters differently.",
+    "origin_background": "Insight research spans Gestalt psychology, neuroscience, psychotherapy, and contemplative studies.",
+    "vervaeke_usage": "Vervaeke uses the machinery of insight as a privileged window into relevance realization because insight shows salience being restructured in real time.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k2 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k2-2026-07-16",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k2 row in the POD extraction sheet. Reference snippet: * C seems to be associated with degree to which brain wiring as SWN Machinery of Insight * Stephen and Dickson: found way to measure how much entropy in processing while trying"
+  },
+  {
+    "term": "Meaning Crisis",
+    "slug": "meaning-crisis",
+    "target_language": "plain-english",
+    "translation": "The modern breakdown in our ability to experience life as coherent, significant, reality-connected, and worth participating in.",
+    "origin_background": "The phrase names a broad modern condition rather than a single historical doctrine, gathering themes of alienation, absurdity, fragmentation, and loss of orientation.",
+    "vervaeke_usage": "For Vervaeke, the meaning crisis is the central civilizational problem his whole project addresses: a collapse in the machinery that once connected truth, wisdom, selfhood, and the sacred.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k2 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k2-2026-07-16",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k2 row in the POD extraction sheet. Reference snippet: to be ignorant of the historical factors that are driving the meaning crisis Foreshadowing the Meaning Crisis * Foreshadow meaning crisis: mythological way of thinking that allows"
+  },
+  {
+    "term": "Meta-cognition",
+    "slug": "meta-cognition",
+    "target_language": "plain-english",
+    "translation": "Thinking about thinking: noticing, regulating, and evaluating one’s own mental processes.",
+    "origin_background": "Metacognition is a standard term in cognitive science, education, and developmental psychology for higher-order monitoring and control of cognition.",
+    "vervaeke_usage": "Vervaeke treats metacognition as crucial for insight, self-correction, and the cultivation of wisdom rather than mere reactive habit.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: * Mindsight: (Daniel Siegal): ability to pick up on other people’s mental states * Meta-cognition * Initiation rituals: * Commitment and loyalty to my own group now more questionab"
+  },
+  {
+    "term": "Meta-Crisis",
+    "slug": "meta-crisis",
+    "target_language": "plain-english",
+    "translation": "A crisis made of many crises that interact with and intensify one another instead of staying isolated.",
+    "origin_background": "The term is contemporary and increasingly used for interlocking ecological, social, political, technological, and existential breakdowns rather than a single failure point.",
+    "vervaeke_usage": "Vervaeke uses the meta-crisis frame to show that modern breakdowns are mutually amplifying and cannot be solved piecemeal without a deeper recovery of wisdom and collective transformation.",
+    "provenance": [
+      "manual-enrichment",
+      "user-curated k4 sheet",
+      "k1/k4 sheet continuity"
+    ],
+    "source_note_title": "POD sheet continuity / existing Meta Crisis entry",
+    "source_note_id": "manual-pod-k4-meta-crisis-2026-07-17",
+    "source_link": "https://docs.google.com/spreadsheets/d/1AlLAZYK3BxUjuyxHPT1GeGtp1ujOxWOtOQS6eFPxxws/edit?gid=0#gid=0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k4 row in the POD extraction sheet. Standalone hyphenated form added because existing corpus had 'Meta Crisis' as the unhyphenated variant."
+  },
+  {
+    "term": "Metanoetics",
+    "slug": "metanoetics",
+    "target_language": "plain-english",
+    "translation": "A philosophy of transformative self-reversal and repentance in which thought becomes conversional rather than merely analytical, and the self is reoriented through radical revision of its stance.",
+    "origin_background": "The term is associated especially with Tanabe’s philosophy of metanoesis and draws on Greek and religious traditions of conversion, repentance, and change of mind, while recasting them philosophically.",
+    "vervaeke_usage": "Vervaeke points to metanoetics as a way philosophy can become existential pilgrimage and self-overcoming rather than a detached circulation of propositions.",
+    "provenance": [
+      "manual-enrichment",
+      "Joplin transcript review",
+      "John Vervaeke’s Lectern"
+    ],
+    "source_note_title": "Notes on No-Thing: John Vervaeke on Nihilism, the Kyoto School, and the Sacred - 2026-08-04",
+    "source_note_id": "aa6e164790fb4fd4ae3e9a9589ede0bb",
+    "source_link": "https://www.youtube.com/watch?v=lPWDQ4HA-uM",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Approved from the Joplin candidate list for the No-Thing / Kyoto School transcript."
+  },
+  {
+    "term": "Metanoia",
+    "slug": "metanoia",
+    "target_language": "plain-english",
+    "translation": "A fundamental turning of the mind and self in which your whole orientation, attention, and way of being are reconfigured.",
+    "origin_background": "The Greek word metanoia has deep religious and philosophical history, especially in Christian contexts where it is often translated as repentance, but more deeply means a radical transformation of understanding and orientation.",
+    "vervaeke_usage": "Vervaeke uses metanoia for the deep reorientation brought about by transformative insight, agapic love, and awakening: not merely changing an opinion, but changing the salience-structuring machinery of the self.",
+    "provenance": [
+      "manual-enrichment",
+      "user-curated k4 sheet",
+      "Awakening from the Meaning Crisis Ep. 16"
+    ],
+    "source_note_title": "Episode 16: Awakening from the Meaning Crisis - Christianity and Agape",
+    "source_note_id": "manual-pod-k4-metanoia-2026-07-17",
+    "source_link": "https://www.meaningcrisis.co/ep-16-awakening-from-the-meaning-crisis-christianity-and-agape/",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k4 row in the POD extraction sheet. Standalone form added because existing corpus had only 'Metanoia / metanoetic passage'."
+  },
+  {
+    "term": "Metanoia / metanoetic passage",
+    "slug": "metanoia-metanoetic-passage",
+    "target_language": "plain-english",
+    "translation": "A deep reorientation of mind, identity, or way of being rather than a small opinion change. It marks the passage into a perspective from which one can question the self one previously inhabited.",
+    "origin_background": "From Greek meta plus a mind or understanding family of terms: a change or going-beyond of mind, orientation, or understanding. In religious and philosophical usage it often names deep reorientation rather than a small opinion change.",
+    "vervaeke_usage": "Vervaeke uses it for a lived reconfiguration of identity and salience, not just swapping one belief for another.",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "provisional",
+    "notes": ""
+  },
+  {
+    "term": "Mindfulness",
+    "slug": "mindfulness",
+    "target_language": "plain-english",
+    "translation": "A disciplined form of attention that lets experience be noticed clearly and responsively rather than automatically, compulsively, or narrowly.",
+    "origin_background": "The term is rooted in Buddhist traditions but has been heavily adapted in modern psychology, therapy, and secular contemplative culture.",
+    "vervaeke_usage": "Vervaeke treats mindfulness as important but incomplete on its own: it can become a gateway into broader transformations of cognition, selfhood, and wisdom.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: rowing confluence between people interested in buddhism and cognitive science * Mindfulness revolution: mindfulness being mentioned everywhere. * Why is this happening? What do we"
+  },
+  {
+    "term": "Modal / modality",
+    "slug": "modal-modality",
+    "target_language": "plain-english",
+    "translation": "A mode of being or relating rather than just a content or belief. The discussion contrasts distinct modalities such as control, participation, curiosity, wonder, tourism, and pilgrimage.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Modal Confusion",
+    "slug": "modal-confusion",
+    "target_language": "plain-english",
+    "translation": "The mistake of trying to meet one kind of need through the wrong mode of being or engagement.",
+    "origin_background": "In Vervaeke’s discussions this is tied to the having/being contrast and to broader phenomenological-existential distinctions about how humans inhabit the world.",
+    "vervaeke_usage": "Vervaeke uses modal confusion to diagnose why modern systems keep offering possession, control, and consumption as fake solutions to existential hunger.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: * to live in the palace is to try and live everything in the having mode. * Modal confusion: try to serve being needs from the having mode * serve a lot of market interests: if can"
+  },
+  {
+    "term": "Mythos",
+    "slug": "mythos",
+    "target_language": "plain-english",
+    "translation": "The narrative, symbolic, and participatory mode through which people inhabit meaning rather than merely stating propositions about it.",
+    "origin_background": "Mythos is a Greek term linked to story, telling, and world-shaping narrative, often contrasted with logos in later thought.",
+    "vervaeke_usage": "Vervaeke uses mythos not as “false story” but as a deep mode of orientation that can train cognition, identity, ritual participation, and contact with perennial patterns.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k2 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k2-2026-07-16",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k2 row in the POD extraction sheet."
+  },
+  {
+    "term": "Narcissism",
+    "slug": "narcissism",
+    "target_language": "plain-english",
+    "translation": "A self-enclosed orientation in which meaning, importance, and value collapse inward around the ego rather than opening into shared reality, mutual transformation, or the good.",
+    "origin_background": "The term originates in psychoanalytic and cultural critique, but it is also used more broadly in moral and existential analysis to name self-enclosure, self-preoccupation, and distorted forms of agency.",
+    "vervaeke_usage": "Vervaeke pairs narcissism with nihilism as a mutually reinforcing oscillation: when shared meaning collapses, the self either retreats into private significance or falls into despairing meaninglessness.",
+    "provenance": [
+      "manual-enrichment",
+      "Joplin transcript review",
+      "John Vervaeke’s Lectern"
+    ],
+    "source_note_title": "Notes on No-Thing: John Vervaeke on Nihilism, the Kyoto School, and the Sacred - 2026-08-04",
+    "source_note_id": "aa6e164790fb4fd4ae3e9a9589ede0bb",
+    "source_link": "https://www.youtube.com/watch?v=lPWDQ4HA-uM",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Approved from the Joplin candidate list for the No-Thing / Kyoto School transcript."
+  },
+  {
+    "term": "Nationalism",
+    "slug": "nationalism",
+    "target_language": "plain-english",
+    "translation": "The sacralizing of the nation as a supreme object of loyalty, identity, and destiny.",
+    "origin_background": "Nationalism is a modern political formation in which people treat the nation-state as the deepest ground of belonging and collective meaning.",
+    "vervaeke_usage": "Vervaeke uses nationalism as an example of how sacred and existential needs can be redirected into pseudo-religious political structures.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k2 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k2-2026-07-16",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k2 row in the POD extraction sheet. Translation seed hint: vervaekes term Reference snippet: olent political change * Powerful pseudo-religious ideology Nationalism * Nationalism: nation-state can take the role that God has taken in the past: * P"
+  },
+  {
+    "term": "Natural Philosophers - Thales",
+    "slug": "natural-philosophers-thales",
+    "target_language": "plain-english",
+    "translation": "The early Greek move to explain the world through rational inquiry into nature, with Thales as a classic starting figure.",
+    "origin_background": "The pre-Socratics or natural philosophers sought intelligible accounts of the cosmos without relying only on mythic narration; Thales is often treated as a symbolic beginning of that shift.",
+    "vervaeke_usage": "This matters in Vervaeke’s story because it marks part of the Greek transformation toward argument, explanation, and rational inquiry.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: doing the Socratic method with the Sophists - also people who claim knowledge Natural Philosophers - Thales * Natural philosophers: first example of it: Thales * A lot of what we h"
+  },
+  {
+    "term": "Neo-shamanism",
+    "slug": "neo-shamanism",
+    "target_language": "plain-english",
+    "translation": "Modern attempts to recover, imitate, or remix shamanic practices outside their original traditional settings.",
+    "origin_background": "Neo-shamanism is a modern spiritual and cultural movement that reworks indigenous and shamanic motifs, often controversially and with mixed depth.",
+    "vervaeke_usage": "Vervaeke mentions the return of neo-shamanic interest as evidence that contemporary people are searching for altered-state and meaning-making practices missing from modern life.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "provisional",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: psycho technologies for altering state of consciousness and enhancing cognition * Rise in neo-shamanism. * Shaman does a lot interesting things to get into a particular state. * Sl"
+  },
+  {
+    "term": "Nietzsche",
+    "slug": "nietzsche",
+    "target_language": "plain-english",
+    "translation": "The philosopher who diagnosed the collapse of inherited meaning frameworks and pushed the question of whether new value and orientation could be created without self-deception.",
+    "origin_background": "Friedrich Nietzsche is central to modern critiques of morality, truth, nihilism, ressentiment, and the death of God.",
+    "vervaeke_usage": "Vervaeke treats Nietzsche as a crucial prophet of the meaning crisis and of the dangers that arise when old sacred structures collapse without wise replacement.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: ng about what you say - but how you think * Doesn’t matter if atheist. * Nietzsche: I fear we are not getting rid of God because we still believe in grammar * We still talk this wa"
+  },
+  {
+    "term": "Nihilism",
+    "slug": "nihilism",
+    "target_language": "plain-english",
+    "translation": "The stance that reality lacks inherent meaning, value, or purpose, so human life appears groundless unless meaning is somehow created or rediscovered.",
+    "origin_background": "Nihilism is a major modern philosophical problem, especially in post-Nietzschean debates about the death of God, the collapse of inherited value structures, and the question of whether meaning can survive disenchantment.",
+    "vervaeke_usage": "Vervaeke uses nihilism as a core diagnosis within the meaning crisis: not just a doctrine, but an existential and cultural condition in which people lose contact with intelligibility, sacredness, and participatory meaning.",
+    "provenance": [
+      "manual-enrichment",
+      "Joplin transcript review",
+      "John Vervaeke’s Lectern"
+    ],
+    "source_note_title": "Notes on No-Thing: John Vervaeke on Nihilism, the Kyoto School, and the Sacred - 2026-08-04",
+    "source_note_id": "aa6e164790fb4fd4ae3e9a9589ede0bb",
+    "source_link": "https://www.youtube.com/watch?v=lPWDQ4HA-uM",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Approved from the Joplin candidate list for the No-Thing / Kyoto School transcript."
+  },
+  {
+    "term": "Nishida",
+    "slug": "nishida",
+    "target_language": "plain-english",
+    "translation": "Kitaro Nishida, the founding figure of the Kyoto School, known for rethinking place, selfhood, and ultimate reality beyond simple subject-object divisions.",
+    "origin_background": "Nishida is a foundational 20th-century Japanese philosopher whose work blends Buddhist insight with Western philosophy and helped establish the conceptual framework later developed by other Kyoto School thinkers.",
+    "vervaeke_usage": "Vervaeke invokes Nishida as one of the key thinkers who helps reframe nothingness, sacredness, and the relation between self and reality beyond the binaries inherited from modernity.",
+    "provenance": [
+      "manual-enrichment",
+      "Joplin transcript review",
+      "John Vervaeke’s Lectern"
+    ],
+    "source_note_title": "Notes on No-Thing: John Vervaeke on Nihilism, the Kyoto School, and the Sacred - 2026-08-04",
+    "source_note_id": "aa6e164790fb4fd4ae3e9a9589ede0bb",
+    "source_link": "https://www.youtube.com/watch?v=lPWDQ4HA-uM",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Approved from the Joplin candidate list for the No-Thing / Kyoto School transcript."
+  },
+  {
+    "term": "Nishitani",
+    "slug": "nishitani",
+    "target_language": "plain-english",
+    "translation": "Keiji Nishitani, a Kyoto School philosopher best known for treating nihilism and emptiness in a way that opens toward religion, self-overcoming, and transformed participation in reality.",
+    "origin_background": "Nishitani’s work, especially Religion and Nothingness and The Self-Overcoming of Nihilism, is a major modern attempt to engage Western nihilism through Buddhist philosophy.",
+    "vervaeke_usage": "Vervaeke treats Nishitani as a central guide for moving from nihilism as wound or lack toward nothingness as an opening into sacredness, transformation, and a deeper realism.",
+    "provenance": [
+      "manual-enrichment",
+      "Joplin transcript review",
+      "John Vervaeke’s Lectern"
+    ],
+    "source_note_title": "Notes on No-Thing: John Vervaeke on Nihilism, the Kyoto School, and the Sacred - 2026-08-04",
+    "source_note_id": "aa6e164790fb4fd4ae3e9a9589ede0bb",
+    "source_link": "https://www.youtube.com/watch?v=lPWDQ4HA-uM",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Approved from the Joplin candidate list for the No-Thing / Kyoto School transcript."
+  },
+  {
+    "term": "No-thing / nothingness",
+    "slug": "no-thing-nothingness",
+    "target_language": "plain-english",
+    "translation": "Not mere blank nonexistence, but the depth dimension in which fixed identities and reified things loosen, making room for transformation, disclosure, and a more luminous relation to reality.",
+    "origin_background": "In Buddhist and Kyoto School contexts, nothingness or no-thingness is not simple negation. It can name emptiness, the collapse of rigid self-world framing, or the opening through which things become newly intelligible.",
+    "vervaeke_usage": "Vervaeke uses no-thingness to mark the shift from nihilistic absence to transformative opening: nothingness ceases to be only a wound and becomes an aperture into sacredness and participation.",
+    "provenance": [
+      "manual-enrichment",
+      "Joplin transcript review",
+      "John Vervaeke’s Lectern"
+    ],
+    "source_note_title": "Notes on No-Thing: John Vervaeke on Nihilism, the Kyoto School, and the Sacred - 2026-08-04",
+    "source_note_id": "aa6e164790fb4fd4ae3e9a9589ede0bb",
+    "source_link": "https://www.youtube.com/watch?v=lPWDQ4HA-uM",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Approved from the Joplin candidate list for the No-Thing / Kyoto School transcript."
+  },
+  {
+    "term": "Nominalize what is meant to what is spoken",
+    "slug": "nominalize-what-is-meant-to-what-is-spoken",
+    "target_language": "plain-english",
+    "translation": "To collapse conveyed meaning into the bare literal wording. The speakers see this as hostile to dialogue because it refuses the fuller intention carried by speech.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Non-theism",
+    "slug": "non-theism",
+    "target_language": "plain-english",
+    "translation": "A religious or spiritual orientation that does not center on a personal creator God while still taking transformation, ultimacy, or sacred depth seriously.",
+    "origin_background": "Non-theism appears in multiple traditions, especially some Buddhist and modern philosophical-religious contexts, as distinct from both classical theism and flat secularism.",
+    "vervaeke_usage": "Vervaeke uses non-theistic space to show that serious spiritual practice and sacred orientation do not always require conventional theistic commitments.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: Individuation 320 Episode 50 - Tillich and Barfield 322 Tillich 322 Non-theism 325 xBarfield 325 ________________ Episode 1 - Introduction https://youtu.be/54l8_ewcOlY * Going to d"
+  },
+  {
+    "term": "Normative conceptual structure",
+    "slug": "normative-conceptual-structure",
+    "target_language": "plain-english",
+    "translation": "The value-laden conceptual framework that silently shapes what counts as real, important, justified, or meaningful before explicit argument even begins.",
+    "origin_background": "Philosophy often distinguishes descriptive concepts from normative structures, but many traditions argue that our conceptual worlds already carry standards, salience patterns, and hidden commitments.",
+    "vervaeke_usage": "Vervaeke uses this kind of phrase to show that supposedly neutral modern frameworks already privilege certain splits and priorities, which then continue to guide people even when they claim to be beyond religion or tradition.",
+    "provenance": [
+      "manual-enrichment",
+      "Joplin transcript review",
+      "John Vervaeke’s Lectern"
+    ],
+    "source_note_title": "Notes on No-Thing: John Vervaeke on Nihilism, the Kyoto School, and the Sacred - 2026-08-04",
+    "source_note_id": "aa6e164790fb4fd4ae3e9a9589ede0bb",
+    "source_link": "https://www.youtube.com/watch?v=lPWDQ4HA-uM",
+    "status": "seed-current",
+    "origin_confidence": "provisional",
+    "notes": "Approved from the Joplin candidate list for the No-Thing / Kyoto School transcript. Canonicalized from the note’s label 'normative ( conceptual structure )'."
+  },
+  {
+    "term": "Normativity",
+    "slug": "normativity",
+    "target_language": "plain-english",
+    "translation": "The field of what counts as appropriate, fitting, or binding in thought and action. In the discussion, it names the orienting standards that shape choice rather than just factual description.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Opponent Processing",
+    "slug": "opponent-processing",
+    "target_language": "plain-english",
+    "translation": "A structured interplay of opposing tendencies that do not simply cancel out, but dynamically constrain and enrich one another so that deeper coordination, balance, or transformation becomes possible.",
+    "origin_background": "The phrase has roots in psychology and systems thinking, but in philosophical use it can describe how apparently opposed poles become mutually informative within a higher-order pattern.",
+    "vervaeke_usage": "Vervaeke uses opponent processing to explain how converging traditions, perspectives, or practices can generate a more powerful framework than either pole alone, especially in dialogical and comparative philosophy.",
+    "provenance": [
+      "manual-enrichment",
+      "Joplin transcript review",
+      "John Vervaeke’s Lectern"
+    ],
+    "source_note_title": "Notes on No-Thing: John Vervaeke on Nihilism, the Kyoto School, and the Sacred - 2026-08-04",
+    "source_note_id": "aa6e164790fb4fd4ae3e9a9589ede0bb",
+    "source_link": "https://www.youtube.com/watch?v=lPWDQ4HA-uM",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Approved from the Joplin candidate list for the No-Thing / Kyoto School transcript."
+  },
+  {
+    "term": "optimal grip",
+    "slug": "optimal-grip",
+    "target_language": "plain-english",
+    "translation": "The best available fit between you and the situation: a poised, dynamically adjusted way of taking in the world so that attention, action, and understanding are neither too narrow nor too diffuse.",
+    "origin_background": "The phrase comes from phenomenology and embodied cognition, especially work associated with Merleau-Ponty and Hubert Dreyfus, where perception and action are understood as ongoing attempts to achieve a better grip on the world.",
+    "vervaeke_usage": "Vervaeke uses optimal grip to connect mental grip and bodily grip within embodied cognition and relevance realization. It marks the dynamically improved attunement in which salience, skill, and world-contact come into alignment, especially in mindfulness, flow, and insight-rich states.",
+    "provenance": [
+      "manual-enrichment",
+      "user-curated k3 sheet",
+      "Awakening from the Meaning Crisis Ep. 11"
+    ],
+    "source_note_title": "Episode 11: Higher States of Consciousness, Part 1",
+    "source_note_id": "manual-pod-k3-optimal-grip-2026-07-17",
+    "source_link": "https://www.meaningcrisis.co/higher-states-of-consciousness-part-1/",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k3 row in the POD extraction sheet. Translation seed hint: part of RR connecting the concept of mental grip and physical grip in embodied cognition. Sheet source: https://docs.google.com/spreadsheets/d/1AlLAZYK3BxUjuyxHPT1GeGtp1ujOxWOtOQS6eFPxxws/edit?gid=0#gid=0"
+  },
+  {
+    "term": "Orienting constraints",
+    "slug": "orienting-constraints",
+    "target_language": "plain-english",
+    "translation": "The pressures or structures that guide attention and action toward some possibilities rather than others. They are constraints not merely because they limit, but because they help disclose what is relevant.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Overfitting",
+    "slug": "overfitting",
+    "target_language": "plain-english",
+    "translation": "Becoming too narrowly adapted to a limited pattern or dataset so that apparent success in one context produces brittleness, bias, and poor general fit in the wider world.",
+    "origin_background": "The term comes from statistics and machine learning, where a model can fit its training data so tightly that it fails to generalize. Vervaeke borrows it as a useful analogy for cognition and adaptive behavior.",
+    "vervaeke_usage": "Vervaeke uses overfitting to show why intelligence needs flexibility, resilience, and relevance realization rather than narrow optimization. Minds can lock into local success patterns that distort broader reality-contact.",
+    "provenance": [
+      "manual-enrichment",
+      "user-curated k4 sheet",
+      "Awakening from the Meaning Crisis Ep. 31"
+    ],
+    "source_note_title": "Episode 31: Embodied-Embedded RR as Dynamical-Developmental GI",
+    "source_note_id": "manual-pod-k4-overfitting-2026-07-17",
+    "source_link": "https://www.meaningcrisis.co/ep-31-awakening-from-the-meaning-crisis-embodied-embedded-rr-as-dynamical-developmental-gi/",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k4 row in the POD extraction sheet. Translation seed hint: probably RR related."
+  },
+  {
+    "term": "p-zombies / philosophical zombies",
+    "slug": "p-zombies-philosophical-zombies",
+    "target_language": "plain-english",
+    "translation": "Hypothetical beings that behave exactly like conscious humans while lacking any inner experience. They are used to test theories of consciousness.",
+    "origin_background": "Philosophical zombies are most associated with David Chalmers and late-20th-century philosophy of mind debates about whether physical explanation can fully account for consciousness.",
+    "vervaeke_usage": "This matters wherever Vervaeke distinguishes intelligent information processing from lived consciousness, salience, and meaningful experience.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Translation seed hint: re:David Chalmers"
+  },
+  {
+    "term": "Parasitic Processing",
+    "slug": "parasitic-processing",
+    "target_language": "plain-english",
+    "translation": "A self-undermining pattern in which the mind's problem-solving and salience machinery gets hijacked into loops that feed anxiety, craving, self-deception, and loss of agency.",
+    "origin_background": "The phrase sits at the intersection of Buddhist insight, cognitive science, and psychopathology. It names a process where adaptive intelligence becomes trapped in maladaptive recursive loops.",
+    "vervaeke_usage": "Vervaeke uses parasitic processing to explain how relevance realization can turn against itself, producing compulsive narrowing, addiction-like reinforcement, and existential distortion instead of wisdom.",
+    "provenance": [
+      "manual-enrichment",
+      "user-curated k4 sheet",
+      "Awakening from the Meaning Crisis Ep. 13"
+    ],
+    "source_note_title": "Episode 13: Awakening from the Meaning Crisis - Buddhism and Parasitic Processing",
+    "source_note_id": "manual-pod-k4-parasitic-processing-2026-07-17",
+    "source_link": "https://www.meaningcrisis.co/ep-13-awakening-from-the-meaning-crisis-buddhism-and-parasitic-processing/",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k4 row in the POD extraction sheet. Existing corpus also has a combined entry 'Reciprocal narrowing / parasitic processing'; this adds the standalone search term."
+  },
+  {
+    "term": "Participatory knowing",
+    "slug": "participatory-knowing",
+    "target_language": "plain-english",
+    "translation": "Knowing by being involved in a way that changes both you and what can show up for you. It is not just observing from outside but being transformed through engagement.",
+    "origin_background": "Vervaeke’s usage resonates with embodied, ecological, and enactive approaches to cognition, plus older philosophical themes about transformation in the knower. It is less a single inherited technical term than a synthesis of those traditions.",
+    "vervaeke_usage": "He uses it for the deepest mode of knowing: the form in which identity, attention, and world-disclosure are reshaped together through participation rather than detached spectatorship.",
+    "provenance": [
+      "manual-enrichment",
+      "Vervaeke core frameworks"
+    ],
+    "source_note_title": "Manual corpus enrichment — Vervaeke core frameworks",
+    "source_note_id": "manual-4p-4e-2026-07-15",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "provisional",
+    "notes": "Upgrades the earlier seed row with explicit 4P background and usage."
+  },
+  {
+    "term": "Particularization (Scope)",
+    "slug": "particularization-scope",
+    "target_language": "plain-english",
+    "translation": "The narrowing of a general pattern, rule, or model so that it fits the concrete demands of a specific situation.",
+    "origin_background": "While not a single canonical textbook term, it belongs to the broader cognitive problem of balancing generalization with local context sensitivity.",
+    "vervaeke_usage": "Vervaeke uses this kind of scope-fitting to show that intelligence is not just abstraction; it must also grip the particulars that matter here and now.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k2 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k2-2026-07-16",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "provisional",
+    "notes": "Promoted from user-curated k2 row in the POD extraction sheet. Reference snippet: ry-motor loop, protecting and promoting auto-poeitic goals will be reinforced Particularization (Scope) * Trying to create a function that overfits with the data *"
+  },
+  {
+    "term": "Perennial questions",
+    "slug": "perennial-questions",
+    "target_language": "plain-english",
+    "translation": "Questions that recur across times and cultures because they arise from enduring features of human existence. Examples here include consciousness, being, intelligibility, and meaning.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Perennialism",
+    "slug": "perennialism",
+    "target_language": "plain-english",
+    "translation": "The view that major wisdom traditions share recurring insights into human transformation, reality, and the path beyond self-deception.",
+    "origin_background": "Perennialism is associated with the “perennial philosophy” tradition, especially in comparative religion, though it is debated and can flatten real differences between traditions.",
+    "vervaeke_usage": "Vervaeke is sympathetic to recurring wisdom patterns across traditions, but he does not simply collapse them into sameness; he treats perennial themes as needing careful cognitive and historical interpretation.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k2 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k2-2026-07-16",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k2 row in the POD extraction sheet. Translation seed hint: include Vervaeke's view"
+  },
+  {
+    "term": "Performative contradiction",
+    "slug": "performative-contradiction",
+    "target_language": "plain-english",
+    "translation": "When the content of what you say clashes with what your act of saying it already presupposes.",
+    "origin_background": "Commonly discussed in speech-act theory and especially associated with Karl-Otto Apel and Jurgen Habermas. The idea is that some claims pragmatically undermine themselves by relying on norms they verbally deny.",
+    "vervaeke_usage": "Vervaeke uses it against positions that deny truth, objectivity, or trans-perspectival claims while still speaking as if their own claim deserves broader authority.",
+    "provenance": [
+      "transcript-expansion",
+      "John Vervaeke and Guy Sengstock Why Modernity Can't See the Sacred Anymore - 2026-07-13"
+    ],
+    "source_note_title": "John Vervaeke and Guy Sengstock Why Modernity Can't See the Sacred Anymore - 2026-07-13",
+    "source_note_id": "d7dad7bdf88149ac87c053ee0f800530",
+    "source_link": "[:/d7dad7bdf88149ac87c053ee0f800530]",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Added from the later transcript note clarification section."
+  },
+  {
+    "term": "Perspectival knowing",
+    "slug": "perspectival-knowing",
+    "target_language": "plain-english",
+    "translation": "Knowing from a situated point of view: a felt orientation in which some things show up as salient, dangerous, inviting, or relevant before you explicitly theorize about them.",
+    "origin_background": "This is not a single famous inherited label in the way knowing-that and knowing-how are. It is better understood as a synthesis of themes from phenomenology, ecological psychology, and situated cognition: how the world shows up from within a lived perspective.",
+    "vervaeke_usage": "He uses it for the salience-shaping, orientation-setting dimension of cognition: the way a situation is already framed for you before deliberate reflection begins.",
+    "provenance": [
+      "manual-enrichment",
+      "Vervaeke core frameworks"
+    ],
+    "source_note_title": "Manual corpus enrichment — Vervaeke core frameworks",
+    "source_note_id": "manual-4p-4e-2026-07-15",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "provisional",
+    "notes": "Added to support the 4Ps cluster explicitly; origin background is interpretive rather than a single canonical source label."
+  },
+  {
+    "term": "Philosophical Silk Road",
+    "slug": "philosophical-silk-road",
+    "target_language": "plain-english",
+    "translation": "A cross-cultural path of wisdom in which Eastern and Western traditions are brought into living contact so they can illuminate each other instead of remaining sealed off in separate worlds.",
+    "origin_background": "The phrase deliberately echoes the historical Silk Road: not a single place to live in, but a route of exchange, encounter, and transformation across civilizations. In Vervaeke's project it names a pilgrimage through sages, practices, and landscapes linking Neoplatonism, Zen, and related traditions in search of a shared lingua philosophica.",
+    "vervaeke_usage": "Vervaeke uses the Philosophical Silk Road as a response to the meaning crisis: a way of recovering the sacred through dialogos between traditions rather than through flattening them into sameness or retreating into one closed orthodoxy.",
+    "provenance": [
+      "manual-enrichment",
+      "user-curated k3 sheet",
+      "johnvervaeke.com"
+    ],
+    "source_note_title": "Walking the Philosophical Silk Road",
+    "source_note_id": "manual-pod-k3-philosophical-silk-road-2026-07-17",
+    "source_link": "https://johnvervaeke.com/series/the-philosophical-silk-road/",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k3 row in the POD extraction sheet. Translation seed hint: from 2025/2026. Sheet source: https://docs.google.com/spreadsheets/d/1AlLAZYK3BxUjuyxHPT1GeGtp1ujOxWOtOQS6eFPxxws/edit?gid=0#gid=0"
+  },
+  {
+    "term": "Pilgrimage as antidote to modernity",
+    "slug": "pilgrimage-as-antidote-to-modernity",
+    "target_language": "plain-english",
+    "translation": "The claim that a pilgrim disposition counters modernity’s habits of control, superficiality, and self-protection. It works by restoring vulnerability, wonder, and transformation as central virtues.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Plato",
+    "slug": "plato",
+    "target_language": "plain-english",
+    "translation": "The philosopher who framed reality, self-transformation, and wisdom in terms of ascent from appearance toward deeper intelligibility and the Good.",
+    "origin_background": "Plato is a foundational Greek philosopher whose dialogues shaped metaphysics, epistemology, psychology, and philosophy as a transformational path.",
+    "vervaeke_usage": "Vervaeke repeatedly returns to Plato because Platonic themes help him discuss forms, participation, psyche, the cave, and the relationship between truth and transformation.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: dern people do not find them relevant, they are not widely read. * In contrast, Plato, Bible, Confucius probably have read feel are relevant in way people from the bronze age aren’"
+  },
+  {
+    "term": "Poiesis",
+    "slug": "poiesis",
+    "target_language": "plain-english",
+    "translation": "A bringing-forth in which something comes into presence through making or disclosure. It differs from mere manufacture because it can include receptive participation in emergence.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Pragmatics",
+    "slug": "pragmatics",
+    "target_language": "plain-english",
+    "translation": "The study of what language conveys in context beyond its literal wording. It matters here because genuine dialogue depends on hearing implied meaning, not just parsing explicit sentences.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Procedural knowing",
+    "slug": "procedural-knowing",
+    "target_language": "plain-english",
+    "translation": "Knowing how to do something: skill, fluent competence, and embodied performance rather than merely stating the right rules.",
+    "origin_background": "It is closely related to the classic knowing-how distinction, especially foregrounded by Gilbert Ryle against the idea that all intelligence reduces to explicit propositions or inner rule books.",
+    "vervaeke_usage": "Vervaeke uses it for the trained performance dimension of cognition: what you can reliably do or enact even when you cannot fully state all the rules that guide you.",
+    "provenance": [
+      "manual-enrichment",
+      "Vervaeke core frameworks"
+    ],
+    "source_note_title": "Manual corpus enrichment — Vervaeke core frameworks",
+    "source_note_id": "manual-4p-4e-2026-07-15",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Added to support the 4Ps cluster explicitly."
+  },
+  {
+    "term": "Propositional knowing",
+    "slug": "propositional-knowing",
+    "target_language": "plain-english",
+    "translation": "Knowing that something is the case: explicit beliefs, claims, statements, and descriptions that can be said or judged true or false.",
+    "origin_background": "This is the most familiar philosophical sense of knowledge in analytic epistemology: knowing-that. Vervaeke inherits the label from that broader tradition rather than inventing it from scratch.",
+    "vervaeke_usage": "He treats it as indispensable but insufficient. You can have lots of propositions without having the skill, orientation, or transformation needed to live wisely.",
+    "provenance": [
+      "manual-enrichment",
+      "Vervaeke core frameworks"
+    ],
+    "source_note_title": "Manual corpus enrichment — Vervaeke core frameworks",
+    "source_note_id": "manual-4p-4e-2026-07-15",
+    "source_link": "",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Added to support the 4Ps cluster explicitly."
+  },
+  {
+    "term": "Propositional tyranny",
+    "slug": "propositional-tyranny",
+    "target_language": "plain-english",
+    "translation": "The domination of thought by explicit propositions alone, such that embodied practice, transformation, participatory knowing, and performative contradiction are pushed to the margins.",
+    "origin_background": "The phrase is a critical label for the tendency to reduce understanding to statements, arguments, and declared beliefs while ignoring what is enacted, embodied, or existentially lived.",
+    "vervaeke_usage": "Vervaeke’s style of critique often pushes beyond propositional circulation by asking what a worldview does, what it enacts, and where its performative contradictions appear; propositional tyranny names the failure to make that move.",
+    "provenance": [
+      "manual-enrichment",
+      "Joplin transcript review",
+      "John Vervaeke’s Lectern"
+    ],
+    "source_note_title": "Notes on No-Thing: John Vervaeke on Nihilism, the Kyoto School, and the Sacred - 2026-08-04",
+    "source_note_id": "aa6e164790fb4fd4ae3e9a9589ede0bb",
+    "source_link": "https://www.youtube.com/watch?v=lPWDQ4HA-uM",
+    "status": "seed-current",
+    "origin_confidence": "provisional",
+    "notes": "Included because the approved Joplin note explicitly flagged it for inclusion alongside the fact-value entry."
+  },
+  {
+    "term": "Psychotechnology",
+    "slug": "psychotechnology",
+    "target_language": "plain-english",
+    "translation": "A tool or practice that systematically alters, trains, extends, or reorganizes the way the mind works.",
+    "origin_background": "The term is used for techniques such as literacy, meditation, ritual, dialogue, and other structured practices that reshape cognition.",
+    "vervaeke_usage": "Psychotechnologies are central for Vervaeke because cultures survive and transform by inventing practices that rewire attention, memory, selfhood, and participation.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: gnificantly. Much more likely its a software change in how people are using the brain. * Psychotechnology: * Technology means systematic use of a tool * Natural born cyborg: brain"
+  },
+  {
+    "term": "Reciprocal narrowing / parasitic processing",
+    "slug": "reciprocal-narrowing-parasitic-processing",
+    "target_language": "plain-english",
+    "translation": "A self-reinforcing process in which attention, identity, and behavior get trapped in ever-narrower loops of salience. In addiction or parasitic processing, the very machinery of intelligence turns against flourishing and progressively reduces agency.",
+    "origin_background": "The human glossary draft explicitly treats reciprocal narrowing, parasitic processing, and addiction formation as cross-sections of the same process. MeaningCrisis.co’s transcript for Episode 13 frames Buddhism as responding to parasitic processing and the machinery of self-deceptive, self-destructive behavior.",
+    "vervaeke_usage": "Vervaeke uses it to explain how relevance realization can be hijacked: what should help us adapt can instead lock us into compulsive, self-confirming loops that narrow worldview, agency, and self-transcendence.",
+    "provenance": [
+      "manual-enrichment",
+      "human glossary draft",
+      "Awakening from the Meaning Crisis Ep. 13"
+    ],
+    "source_note_title": "Human glossary draft / Episode 13: Buddhism and Parasitic Processing",
+    "source_note_id": "manual-rn-2026-07-15",
+    "source_link": "https://www.meaningcrisis.co/ep-13-awakening-from-the-meaning-crisis-buddhism-and-parasitic-processing/",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Added because this is one of the major negative dynamics in Vervaeke’s framing of the meaning crisis."
+  },
+  {
+    "term": "Reciprocal opening",
+    "slug": "reciprocal-opening",
+    "target_language": "plain-english",
+    "translation": "The mutually amplifying opening in which self and world, or self and other, disclose more of themselves to each other. It is the opposite dynamic to reciprocal narrowing: agency, insight, and connection widen instead of collapsing.",
+    "origin_background": "MeaningCrisis.co’s Episode 38 transcript explicitly describes agape and 4E cognitive science in terms of reciprocal opening, and external transcript/search references describe it as the opposite of reciprocal narrowing and as a key feature of love, dialogos, and transformation.",
+    "vervaeke_usage": "Vervaeke uses it for the positive dynamical spiral in which better attention, better relationship, and better disclosure reinforce each other, allowing salience, wisdom, and transformation to deepen together.",
+    "provenance": [
+      "manual-enrichment",
+      "Awakening from the Meaning Crisis Ep. 38",
+      "transcript search"
+    ],
+    "source_note_title": "Episode 38: Agape and 4E Cognitive Science",
+    "source_note_id": "manual-ro-2026-07-15",
+    "source_link": "https://www.meaningcrisis.co/ep-38-awakening-from-the-meaning-crisis-agape-and-4e-cognitive-science/",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Added as the explicit positive counterpart to reciprocal narrowing."
+  },
+  {
+    "term": "Releasement",
+    "slug": "releasement",
+    "target_language": "plain-english",
+    "translation": "A letting-be rather than a grasping or controlling stance toward reality. It names the felt loosening by which one becomes available to what exceeds one’s plans.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Relevance realization",
+    "slug": "relevance-realization",
+    "target_language": "plain-english",
+    "translation": "The core cognitive ability to zero in on what matters while ignoring the vast background of what does not. Vervaeke treats it as fundamental to intelligence because without it thought and action would drown in combinatorial explosion.",
+    "origin_background": "The term is central to Vervaeke’s cognitive-science program and is explicitly foregrounded across Awakening from the Meaning Crisis episodes 28–31, where he develops it in dialogue with problem formulation, dynamical systems, embodied and embedded cognition, and general intelligence.",
+    "vervaeke_usage": "He uses it as the engine underneath salience, insight, problem solving, worldview attunement, and even spirituality: the process by which relevance gets discovered, enacted, and refined across mind, body, and world.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "human glossary draft"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes / human glossary draft",
+    "source_note_id": "manual-rr-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Added from the public POD notes doc plus the earlier human glossary draft."
+  },
+  {
+    "term": "Religio",
+    "slug": "religio",
+    "target_language": "plain-english",
+    "translation": "For Vervaeke, a name for the meaning-binding dimension of life: the sense of being bound into a world of significance that grounds both self and world.",
+    "origin_background": "He uses the Latin-rooted term deliberately to evoke religion without simply meaning institutional religion. In prior glossary material, it is linked to relinking or binding and to a phenomenology of meaning-making rather than to dogma alone.",
+    "vervaeke_usage": "It names the generalized relevance-realization or spirituality layer that includes connectedness, caring, self-transcendence, and fundamental framing.",
+    "provenance": [
+      "transcript-expansion",
+      "human glossary draft"
+    ],
+    "source_note_title": "Human Vervaeke glossary draft",
+    "source_note_id": "",
+    "source_link": "",
+    "status": "seed-candidate",
+    "origin_confidence": "grounded",
+    "notes": "Not in the first sacredness deck; pulled from the prior human glossary text because it seems important for the app corpus."
+  },
+  {
+    "term": "Sacredness",
+    "slug": "sacredness",
+    "target_language": "plain-english",
+    "translation": "A dimension of reality experienced as intrinsically worthy of reverence rather than mere use. Here it is tied to forms of meaning and obligation that are not simply human inventions.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Salience Landscape",
+    "slug": "salience-landscape",
+    "target_language": "plain-english",
+    "translation": "The organized field of what stands out to you as important, relevant, urgent, attractive, dangerous, or worth acting on.",
+    "origin_background": "The metaphor joins ecological and phenomenological ideas about attention, action, and world-disclosure. It treats relevance not as a single spotlight but as a structured landscape of prominence and pull.",
+    "vervaeke_usage": "Vervaeke uses salience landscape to explain how consciousness and relevance realization shape experience before explicit thought. Transformation changes not just beliefs but what shows up as real, pressing, and meaningful in the first place.",
+    "provenance": [
+      "manual-enrichment",
+      "user-curated k4 sheet",
+      "Awakening from the Meaning Crisis Ep. 10"
+    ],
+    "source_note_title": "Episode 10: Consciousness",
+    "source_note_id": "manual-pod-k4-salience-landscape-2026-07-17",
+    "source_link": "https://www.meaningcrisis.co/episode-10-consciousness/",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k4 row in the POD extraction sheet."
+  },
+  {
+    "term": "Schopenhauer",
+    "slug": "schopenhauer",
+    "target_language": "plain-english",
+    "translation": "The philosopher who emphasized the primacy of will, suffering, and the irrational depths beneath surface rationality.",
+    "origin_background": "Arthur Schopenhauer is a major 19th-century philosopher whose work shaped later pessimism, existential thought, psychoanalytic sensibilities, and Nietzsche.",
+    "vervaeke_usage": "Vervaeke uses Schopenhauer as part of the genealogy of modernity’s struggle with meaning, irrationality, and the limits of purely rational self-understanding.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: the psyche and world-making capacity * Priority of the will Schopenhauer * godfather of nihilism * Up-down model. Rational part and irrational part."
+  },
+  {
+    "term": "Scola / schole",
+    "slug": "scola-schole",
+    "target_language": "plain-english",
+    "translation": "A Greek notion often flattened into “leisure,” but really meaning the free, contemplative time in which truth can appear. It is the root of “school,” implying that learning once depended on non-productive openness.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Self-transcendence",
+    "slug": "self-transcendence",
+    "target_language": "plain-english",
+    "translation": "Moving beyond narrow ego-centered fixation into a wider, deeper, and more reality-responsive mode of being.",
+    "origin_background": "The phrase has roots across religious, existential, and psychological traditions, including Frankl, Maslow, phenomenology, and contemplative practice.",
+    "vervaeke_usage": "Self-transcendence is central for Vervaeke because wisdom requires decentering, transformation, and participation in something more than self-protective looping.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: * Get into a historical account of meaning. * Talk about connection meaning, wisdom and self-transcendence * Why do human beings seek to alter their consciousness? * Why does intel"
+  },
+  {
+    "term": "Shamanic",
+    "slug": "shamanic",
+    "target_language": "plain-english",
+    "translation": "Referring to traditions of guided passage through altered or threshold states for the sake of healing, insight, or communal orientation. It is invoked here as something deeper than merely taking psychedelics.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Shamanism",
+    "slug": "shamanism",
+    "target_language": "plain-english",
+    "translation": "A family of ritual and altered-state practices in which specialists reshape attention, identity, and meaning in order to heal, guide, or disclose reality differently.",
+    "origin_background": "Shamanism is an umbrella label applied across many cultures for ritual specialists who use trance, symbol, dance, ordeal, and altered consciousness.",
+    "vervaeke_usage": "Vervaeke treats shamanism as an early psychotechnology that helped expand cognition, distributed meaning-making, and the human capacity for transformation.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: ness? * Why does intelligence need to be conjoined to an altered state of consciousness * Shamanism, and ritual, and the flow state (in the zone). * Psychedelic experiences. * Myst"
+  },
+  {
+    "term": "Situational Awareness",
+    "slug": "situational-awareness",
+    "target_language": "plain-english",
+    "translation": "An intelligent grasp of what is going on here and now, including what matters, what can happen next, and what action would fit.",
+    "origin_background": "The term is widely used in military, aviation, and cognitive science contexts for real-time environmental understanding.",
+    "vervaeke_usage": "Vervaeke uses it to show that relevance is not just internal computation; it is a skilled attunement to the live situation.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: * Skill of RR -> so computational level not going to do it Situational Awareness * Wittgenstein: propositional depends on the procedural. * Eve"
+  },
+  {
+    "term": "Socrates",
+    "slug": "socrates",
+    "target_language": "plain-english",
+    "translation": "The philosopher who made wisdom a practice of questioning, self-examination, and transformation rather than the possession of ready-made answers.",
+    "origin_background": "Socrates is the classical Athenian philosopher known mainly through Plato and Xenophon, and he became a foundational figure for philosophy as a way of life.",
+    "vervaeke_usage": "Vervaeke treats Socrates as a pivotal exemplar of dialectic, humility, and the restructuring of attention around the search for wisdom.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: can transcend and see the world as beautiful * Huge influence on Plato * Socrates: epitomizes the Greek form of the axial revolution. Socratic revolution. * We are no longer in the"
+  },
+  {
+    "term": "Sole authorship",
+    "slug": "sole-authorship",
+    "target_language": "plain-english",
+    "translation": "The belief that humans can fully constitute meaning and normativity by themselves. The panel treats this as spiritually and culturally destabilizing because it erases any given order to answer to.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Solipsism",
+    "slug": "solipsism",
+    "target_language": "plain-english",
+    "translation": "The view or tendency that collapses reality into what is available only to the isolated subject, making shared meaning, real otherness, and participatory contact difficult or impossible.",
+    "origin_background": "Solipsism is a classic philosophical problem emerging from extreme forms of subject-centered epistemology, especially in post-Cartesian modern thought.",
+    "vervaeke_usage": "Vervaeke uses solipsism as one pole of a modern trap: culture oscillates between third-person skepticism and first-person enclosure, leaving participatory knowing and shared meaning impoverished.",
+    "provenance": [
+      "manual-enrichment",
+      "Joplin transcript review",
+      "John Vervaeke’s Lectern"
+    ],
+    "source_note_title": "Notes on No-Thing: John Vervaeke on Nihilism, the Kyoto School, and the Sacred - 2026-08-04",
+    "source_note_id": "aa6e164790fb4fd4ae3e9a9589ede0bb",
+    "source_link": "https://www.youtube.com/watch?v=lPWDQ4HA-uM",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Approved from the Joplin candidate list for the No-Thing / Kyoto School transcript."
+  },
+  {
+    "term": "Spirituality",
+    "slug": "spirituality",
+    "target_language": "plain-english",
+    "translation": "The dimension of life concerned with transformation, ultimacy, depth, and a wiser relationship to self, reality, and the sacred.",
+    "origin_background": "Spirituality is broader than formal religion and can refer to practices, orientations, or experiences aimed at deep transformation and meaningful participation.",
+    "vervaeke_usage": "Vervaeke treats spirituality as something that should be reclaimed from both reductionism and superstition: a serious domain of psychotechnology, wisdom, and self-transcendence.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k2 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k2-2026-07-16",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k2 row in the POD extraction sheet. Reference snippet: * Many in the ancient world read him. Platonis/neoplatonism bedrock of western spirituality * Plato traumatised by the death of Socrates - keeps coming back to it. How could his be"
+  },
+  {
+    "term": "Super-salience (supersalient)",
+    "slug": "super-salience",
+    "target_language": "plain-english",
+    "translation": "An intensified form of salience in which something stands out with exceptional vividness, presence, and attention-grabbing force. In positive forms it can accompany flow or awakening; in distorted forms it can be exploited by compulsive or addictive attention loops.",
+    "origin_background": "The Tim Ferriss interview transcript has Vervaeke explicitly say that in flow 'everything is super salient' and 'super present.' Related higher-states material in Awakening from the Meaning Crisis Episode 11 describes a dramatic increase in clarity, vividness, brightness, and sense-making, which fits the same salience intensification family.",
+    "vervaeke_usage": "Vervaeke uses the idea to point at how relevance realization can become especially vivid and powerful: more of the world lights up as meaningful, actionable, and real. It helps explain why flow, insight, and transformed states can feel hyper-real rather than merely intense.",
+    "provenance": [
+      "manual-enrichment",
+      "Tim Ferriss transcript",
+      "Awakening from the Meaning Crisis Ep. 11"
+    ],
+    "source_note_title": "Tim Ferriss interview transcript / Episode 11: Higher States of Consciousness, Part 1",
+    "source_note_id": "manual-supersalience-2026-07-15",
+    "source_link": "https://tim.blog/2023/02/25/john-vervaeke-transcript/",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Added because the exact phrase 'super salient' appears in Vervaeke’s discussion of flow and higher states."
+  },
+  {
+    "term": "Tanabe",
+    "slug": "tanabe",
+    "target_language": "plain-english",
+    "translation": "Hajime Tanabe, a Kyoto School philosopher known for metanoetics, repentance, and transformative philosophical pilgrimage beyond self-certainty.",
+    "origin_background": "Tanabe is a major Kyoto School thinker whose work on metanoesis, self-critique, and religious transformation offers a distinct response to modern crisis and philosophical impasse.",
+    "vervaeke_usage": "Vervaeke uses Tanabe as a key example of how philosophy can become transformative self-overcoming rather than mere conceptual argument, especially in relation to nihilism and the sacred.",
+    "provenance": [
+      "manual-enrichment",
+      "Joplin transcript review",
+      "John Vervaeke’s Lectern"
+    ],
+    "source_note_title": "Notes on No-Thing: John Vervaeke on Nihilism, the Kyoto School, and the Sacred - 2026-08-04",
+    "source_note_id": "aa6e164790fb4fd4ae3e9a9589ede0bb",
+    "source_link": "https://www.youtube.com/watch?v=lPWDQ4HA-uM",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Approved from the Joplin candidate list for the No-Thing / Kyoto School transcript."
+  },
+  {
+    "term": "Teleology",
+    "slug": "teleology",
+    "target_language": "plain-english",
+    "translation": "An orientation toward ends, purposes, or fulfillment rather than a view of things as only pushed around by blind causes.",
+    "origin_background": "The term comes from Greek telos, meaning end or goal, and became central in Aristotle and later philosophy for explaining directedness and development.",
+    "vervaeke_usage": "Vervaeke uses teleology to recover why living systems, practices, and persons often make more sense when understood in terms of realization, orientation, and purpose rather than mere mechanism.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k2 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k2-2026-07-16",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k2 row in the POD extraction sheet."
+  },
+  {
+    "term": "The Agent-Arena Relationship",
+    "slug": "the-agent-arena-relationship",
+    "target_language": "plain-english",
+    "translation": "The dynamic fit between a being trying to act and the meaningful world in which action becomes possible, relevant, and intelligible.",
+    "origin_background": "This vocabulary belongs to ecological, enactive, and relevance-realization ways of thinking that treat cognition as world-involving rather than sealed inside the head.",
+    "vervaeke_usage": "It is one of Vervaeke’s core framing devices for explaining intelligence, salience, and wisdom as adaptive coupling between person and world.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: and understanding of the world * World of purpose, things moving on purpose The Agent-Arena Relationship * His view makes sense of what he sees around him. This view external world"
+  },
+  {
+    "term": "The Cave",
+    "slug": "the-cave",
+    "target_language": "plain-english",
+    "translation": "Plato’s image of humans mistaking shadows for reality and resisting the painful transformation required to see more truly.",
+    "origin_background": "This is shorthand for Plato’s Allegory or Myth of the Cave from the Republic, a foundational image for ignorance, awakening, and education.",
+    "vervaeke_usage": "Vervaeke uses the cave as a model of how insight changes not just beliefs but the whole machinery by which self and world are experienced.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: knowing: not just changing my mind, knowing with the very machinery of my self Myth of the Cave * People in cave chained to a wall, with a fire, just see the shadows * Take the sha"
+  },
+  {
+    "term": "The Numinous",
+    "slug": "the-numinous",
+    "target_language": "plain-english",
+    "translation": "A felt encounter with the mysteriously powerful, awe-inducing, and reality-disclosing dimension of the sacred.",
+    "origin_background": "The classic modern background is Rudolf Otto, who used the numinous for the uncanny, fascinating, overwhelming character of sacred encounter.",
+    "vervaeke_usage": "Vervaeke uses the numinous to explain how sacredness can be experienced as more than doctrine: as a transformative disclosure that seizes and reorients the person.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: - the fundamental experience * The experience of the numinous is to experience the transgressive side of the sacredness, how it opens us up in wonder and awe, and takes us to the h"
+  },
+  {
+    "term": "The Sacred",
+    "slug": "the-sacred",
+    "target_language": "plain-english",
+    "translation": "The dimension of reality experienced as ultimately worthy of devotion, transformation, and reorientation—not just as a doctrine to affirm.",
+    "origin_background": "The sacred has a broad religious and anthropological background, but modern thinkers often distinguish it from institutional religion or merely moral respectability.",
+    "vervaeke_usage": "Vervaeke distinguishes the sacred from thin religiosity: the sacred names what most deeply calls, reorders, and transforms one’s way of being.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Translation seed hint: his definition related to experience not doctrine Reference snippet: * Serious playing: put themselves in a liminal play: normal world and the sacred world they want to dwell in. See how if they want to go through the change that religion is demandi"
+  },
+  {
+    "term": "The Sophists",
+    "slug": "the-sophists",
+    "target_language": "plain-english",
+    "translation": "Teachers of rhetoric and success-oriented argument who could make a case skillfully without necessarily being ordered toward truth.",
+    "origin_background": "The Sophists were influential educators in classical Greece, often presented by Plato as valuing persuasion and social advantage over wisdom.",
+    "vervaeke_usage": "Vervaeke uses the contrast between Socrates and the Sophists to highlight the difference between manipulative cleverness and truth-oriented rationality.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: ut * Two groups of people accredited as being wise were the philosophers and the sophists * Pythagoras invented the word philosophy: * Philea - friendship love * Sophia - wisdom *"
+  },
+  {
+    "term": "The view from nowhere",
+    "slug": "the-view-from-nowhere",
+    "target_language": "plain-english",
+    "translation": "The fantasy that you could describe reality from a completely neutral, perspective-free standpoint — as if you were seeing without standing anywhere.",
+    "origin_background": "Most directly associated with Thomas Nagel, especially The View from Nowhere (1986). The phrase names the aspiration toward objectivity by trying to transcend one's limited point of view.",
+    "vervaeke_usage": "Vervaeke uses it critically: if truth requires a standpoint outside every standpoint, the ideal starts to look impossible or incoherent.",
+    "provenance": [
+      "transcript-expansion",
+      "John Vervaeke and Guy Sengstock Why Modernity Can't See the Sacred Anymore - 2026-07-13"
+    ],
+    "source_note_title": "John Vervaeke and Guy Sengstock Why Modernity Can't See the Sacred Anymore - 2026-07-13",
+    "source_note_id": "d7dad7bdf88149ac87c053ee0f800530",
+    "source_link": "[:/d7dad7bdf88149ac87c053ee0f800530]",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Added from the later transcript note clarification section."
+  },
+  {
+    "term": "Theoria",
+    "slug": "theoria",
+    "target_language": "plain-english",
+    "translation": "The Greek ideal of contemplative seeing or beholding. It suggests a receptive mode of understanding that is not reducible to technical problem-solving.",
+    "origin_background": "Originally a Greek word tied to beholding, contemplative seeing, and in some historical contexts sacred or civic viewing or journeying. Vervaeke leans on the older contemplative sense rather than the modern idea of detached theory.",
+    "vervaeke_usage": "He uses it to recover a receptive, transformative mode of understanding rather than narrow problem-solving or information capture.",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": ""
+  },
+  {
+    "term": "Tillich",
+    "slug": "tillich",
+    "target_language": "plain-english",
+    "translation": "The theologian-philosopher who interpreted religion in terms of ultimate concern rather than narrow supernatural belief alone.",
+    "origin_background": "Paul Tillich is a major 20th-century Protestant thinker known for existential theology, ultimate concern, and the courage to be.",
+    "vervaeke_usage": "Vervaeke uses Tillich as a resource for talking about depth, ultimacy, and the sacred in a way that can survive the collapse of naïve supernaturalism.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: 318 The Sacred Second Self 320 Jung and Individuation 320 Episode 50 - Tillich and Barfield 322 Tillich 322 Non-theism 325 xBarfield 325 ________________ Episode 1 - Introduction h"
+  },
+  {
+    "term": "Tourist vs pilgrim",
+    "slug": "tourist-vs-pilgrim",
+    "target_language": "plain-english",
+    "translation": "A typology contrasting protected consumption with transformative openness. The tourist carries their world like a bubble, while the pilgrim consents to being changed by encounter.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Transformative Experience",
+    "slug": "transformative-experience",
+    "target_language": "plain-english",
+    "translation": "An experience that does not just add information but changes the person in a way they could not fully evaluate beforehand.",
+    "origin_background": "A clear modern reference is L. A. Paul’s Transformative Experience, though the broader idea also resonates with religious conversion, awakening, and deep therapy.",
+    "vervaeke_usage": "Vervaeke uses transformative experience to explain why some kinds of knowing and healing involve becoming different, not just learning facts.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Reference snippet: experience that was somehow more real than this. Have to change the world and myself. * Transformative experience. Good research shows they are right. Their lives get better * Prop"
+  },
+  {
+    "term": "Transjective",
+    "slug": "transjective",
+    "target_language": "plain-english",
+    "translation": "Real in the relation between agent and world rather than existing only inside the subject or only inside the object.",
+    "origin_background": "The term is a Vervaeke-style extension beyond the usual subjective/objective split. It is used to name fitting, meaning, and intelligibility as relational achievements rather than private projections or brute object-properties.",
+    "vervaeke_usage": "Vervaeke uses transjective language to explain why meaning, problem-solving, and wisdom are not merely subjective feelings or objective facts. They emerge in the fit between self and world, where relevance is realized.",
+    "provenance": [
+      "manual-enrichment",
+      "user-curated k4 sheet",
+      "Awakening from the Meaning Crisis Ep. 44"
+    ],
+    "source_note_title": "Episode 44: Awakening from the Meaning Crisis - Theories of Wisdom",
+    "source_note_id": "manual-pod-k4-transjective-2026-07-17",
+    "source_link": "https://www.meaningcrisis.co/ep-44-awakening-from-the-meaning-crisis-theories-of-wisdom/",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k4 row in the POD extraction sheet."
+  },
+  {
+    "term": "Trivializing redescription",
+    "slug": "trivializing-redescription",
+    "target_language": "plain-english",
+    "translation": "A rhetorical move that reduces a rich claim to a thinner, more dismissible version of itself. It allows someone to avoid genuine engagement while pretending to have answered the point.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Universal calculus",
+    "slug": "universal-calculus",
+    "target_language": "plain-english",
+    "translation": "Leibniz’s dream of a formal symbolic system that could resolve reasoning by calculation. It stands here for the ambition to reduce understanding to explicit, computable procedure.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Verticality",
+    "slug": "verticality",
+    "target_language": "plain-english",
+    "translation": "The idea that reality and life have real depth: some ways of being are genuinely higher, truer, wiser, or more awakening than others.",
+    "origin_background": "Not a single coined historical term so much as a shorthand for older moral, spiritual, and philosophical pictures in which value is not flat. Vervaeke uses it for an upward orientation toward what is better rather than merely preferred.",
+    "vervaeke_usage": "In the note, it contrasts with a flattened modern or postmodern picture where there are only perspectives and preferences side-by-side.",
+    "provenance": [
+      "transcript-expansion",
+      "John Vervaeke and Guy Sengstock Why Modernity Can't See the Sacred Anymore - 2026-07-13"
+    ],
+    "source_note_title": "John Vervaeke and Guy Sengstock Why Modernity Can't See the Sacred Anymore - 2026-07-13",
+    "source_note_id": "d7dad7bdf88149ac87c053ee0f800530",
+    "source_link": "[:/d7dad7bdf88149ac87c053ee0f800530]",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Added from the top-of-note clarification, not from the original Anki deck."
+  },
+  {
+    "term": "Via contemplativa",
+    "slug": "via-contemplativa",
+    "target_language": "plain-english",
+    "translation": "The contemplative way of life centered on attention, receptivity, and insight. The speakers contrast it with a culture that legitimates only productivity and output.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Vico’s principle",
+    "slug": "vicos-principle",
+    "target_language": "plain-english",
+    "translation": "The idea, associated with Giambattista Vico, that we know something most fully when we can make it. The discussion treats this as a pivotal move toward equating understanding with fabrication.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "virtues",
+    "slug": "virtues",
+    "target_language": "plain-english",
+    "translation": "Stable excellences of character and perception that make a person reliably better at living well and responding fittingly to reality.",
+    "origin_background": "The classic background is Greek virtue ethics, especially Aristotle, where virtues are cultivated habits that align character, judgment, and action.",
+    "vervaeke_usage": "Vervaeke treats virtues less as moral decoration and more as cognitive-existential capacities that improve wisdom, self-transcendence, and contact with what is real.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Translation seed hint: aristotle etc"
+  },
+  {
+    "term": "vitalism",
+    "slug": "vitalism",
+    "target_language": "plain-english",
+    "translation": "The idea that life cannot be fully explained by mechanical processes alone and involves some irreducible principle of living organization.",
+    "origin_background": "Vitalism is a family of historical views in biology and philosophy that opposed purely mechanistic explanations of life, though many strong forms are no longer scientifically accepted.",
+    "vervaeke_usage": "Vervaeke does not endorse crude vitalism, but he often argues that living, cognitive, and meaning-making systems require richer accounts than flat mechanism can provide.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k2 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k2-2026-07-16",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k2 row in the POD extraction sheet. Translation seed hint: include Vervaeke's view"
+  },
+  {
+    "term": "Weltanschauung (worldview)",
+    "slug": "weltanschauung-worldview",
+    "target_language": "plain-english",
+    "translation": "A comprehensive way of seeing and inhabiting reality: the background picture of what the world is like and how one fits into it.",
+    "origin_background": "The German Weltanschauung literally means world-view and became a standard term for civilizational or philosophical outlooks.",
+    "vervaeke_usage": "Vervaeke uses worldview language to show that meaning crises are not just about isolated beliefs but about whole frameworks of salience, value, and identity.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k2 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k2-2026-07-16",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k2 row in the POD extraction sheet."
+  },
+  {
+    "term": "Weltgeist",
+    "slug": "weltgeist",
+    "target_language": "plain-english",
+    "translation": "World-spirit: the larger civilizational or historical intelligibility that shapes an age, a culture, or the unfolding of shared meaning beyond any one individual mind.",
+    "origin_background": "Weltgeist is a German idealist term associated especially with Hegel, where it names the spirit of the world or of history as it realizes itself through cultural and historical development.",
+    "vervaeke_usage": "In Vervaeke-adjacent usage, weltgeist can name the larger field of shared intelligibility or spirit of the times that responds when a culture bottoms out in nihilism and begins to reorient toward the sacred.",
+    "provenance": [
+      "manual-enrichment",
+      "Joplin transcript review",
+      "John Vervaeke’s Lectern"
+    ],
+    "source_note_title": "Notes on No-Thing: John Vervaeke on Nihilism, the Kyoto School, and the Sacred - 2026-08-04",
+    "source_note_id": "aa6e164790fb4fd4ae3e9a9589ede0bb",
+    "source_link": "https://www.youtube.com/watch?v=lPWDQ4HA-uM",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Approved from the Joplin candidate list for the No-Thing / Kyoto School transcript. Added after the user explicitly requested it; canonicalized from the note’s spelling 'veltgeist'."
+  },
+  {
+    "term": "wisdom",
+    "slug": "wisdom",
+    "target_language": "plain-english",
+    "translation": "The cultivated ability to realize what matters, see through self-deception, and respond well to complex life situations in a way that deepens truth, meaning, and transformation.",
+    "origin_background": "Wisdom is one of the oldest philosophical and religious ideals, but in Vervaeke's work it is also treated as a legitimate target of cognitive science and psychology rather than as mere moral decoration or inspirational vagueness.",
+    "vervaeke_usage": "Vervaeke uses wisdom as the central integrative aim of his project: not just intelligence or knowledge, but the optimization of cognition and character toward reality-contact, reduced self-deception, and meaningful self-transcendence.",
+    "provenance": [
+      "manual-enrichment",
+      "user-curated k4 sheet",
+      "Awakening from the Meaning Crisis Ep. 45"
+    ],
+    "source_note_title": "Episode 45: Awakening from the Meaning Crisis - The Nature of Wisdom",
+    "source_note_id": "manual-pod-k4-wisdom-2026-07-17",
+    "source_link": "https://www.meaningcrisis.co/ep-45-awakening-from-the-meaning-crisis-the-nature-of-wisdom/",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k4 row in the POD extraction sheet."
+  },
+  {
+    "term": "Wonder",
+    "slug": "wonder",
+    "target_language": "plain-english",
+    "translation": "A posture in which self and world are questioned together and reality is allowed to exceed one’s frame. It differs from curiosity by inviting transformation rather than mere information capture.",
+    "origin_background": "",
+    "vervaeke_usage": "",
+    "provenance": [
+      "anki-seed",
+      "Glossary – What Happens When a Culture Loses the Sacred"
+    ],
+    "source_note_title": "Glossary – What Happens When a Culture Loses the Sacred",
+    "source_note_id": "0fa95d834e4c4f518adce16fef3fca45",
+    "source_link": "[:/0fa95d834e4c4f518adce16fef3fca45]",
+    "status": "seed-current",
+    "origin_confidence": "blank",
+    "notes": ""
+  },
+  {
+    "term": "Zen Neoplatonism",
+    "slug": "zen-neoplatonism",
+    "target_language": "plain-english",
+    "translation": "Vervaeke’s comparative framework for bringing Zen and Neoplatonic traditions into deep dialogue so they can jointly illuminate participation, transformation, sacredness, and the overcoming of modern fragmentation.",
+    "origin_background": "This is a Vervaeke-specific synthetic framing that draws cross-culturally on Zen, Daoist-Chan development, Neoplatonism, and related traditions rather than treating East and West as sealed conceptual worlds.",
+    "vervaeke_usage": "Vervaeke uses Zen Neoplatonism to break the oscillation between nihilism and narcissism by recovering dialogical, participatory, and opponent-processing structures that can support a post-nihilistic encounter with the sacred.",
+    "provenance": [
+      "manual-enrichment",
+      "Joplin transcript review",
+      "John Vervaeke’s Lectern"
+    ],
+    "source_note_title": "Notes on No-Thing: John Vervaeke on Nihilism, the Kyoto School, and the Sacred - 2026-08-04",
+    "source_note_id": "aa6e164790fb4fd4ae3e9a9589ede0bb",
+    "source_link": "https://www.youtube.com/watch?v=lPWDQ4HA-uM",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Approved from the Joplin candidate list for the No-Thing / Kyoto School transcript."
+  },
+  {
+    "term": "zombies",
+    "slug": "zombies",
+    "target_language": "plain-english",
+    "translation": "A modern mythic image of living people stripped of higher agency and meaning, moving through reality in a compulsive, deadened way.",
+    "origin_background": "The zombie comes from Afro-Caribbean and especially Haitian religious and folklore traditions before becoming a staple modern horror figure. In contemporary culture it often symbolizes dehumanization, contagion, mass conformity, and social collapse.",
+    "vervaeke_usage": "Vervaeke treats zombie imagery as a cultural symptom: it expresses the fear that people can remain biologically alive while existentially, socially, or spiritually hollowed out.",
+    "provenance": [
+      "manual-enrichment",
+      "POD notes doc",
+      "user-curated k1 sheet"
+    ],
+    "source_note_title": "POD's Awakening from the Meaning Crisis Notes",
+    "source_note_id": "manual-pod-k1-2026-07-15",
+    "source_link": "https://docs.google.com/document/d/1VEhfb09YIZLW1a__Ck4uq_618SYP4fwW5b3YimZaux4/edit?tab=t.0",
+    "status": "seed-current",
+    "origin_confidence": "grounded",
+    "notes": "Promoted from user-curated k1 row in the POD extraction sheet. Translation seed hint: cultural fascination with zombies - work with mastropiestro?"
+  }
+]
