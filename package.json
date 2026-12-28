@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "exports": {
-    ".": "./ride/src/index.ts",
+    ".": "./ride/src/index.tsx",
     "./manifest": "./ride/src/manifest.ts"
   },
   "scripts": {
