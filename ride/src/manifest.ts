@@ -31,5 +31,20 @@ export const manifest: PluginManifest = {
   },
   stateSchemaVersion: 1,
   privacy: { sensitivity: 'low', cloudSyncDefault: 'on' },
+  backend: {
+    storage: 'trusted-collections',
+    callables: [
+      { name: 'submitTranslation', auth: 'email' },
+      { name: 'submitNewTerm', auth: 'email' },
+      { name: 'listSuggestions', auth: 'optional' },
+      { name: 'statusMeta', auth: 'none' },
+      { name: 'moderatorCheck', auth: 'optional' },
+      { name: 'getSuggestion', auth: 'optional' },
+      { name: 'transitionSuggestion', auth: 'moderator' },
+      { name: 'deleteSuggestion', auth: 'moderator' },
+    ],
+    collections: [{ name: 'vervaekeSuggestions', access: 'trusted-function-only' }],
+    secrets: [],
+  },
   routes: ['/term/:slug', '/activity', '/moderate'],
 };
