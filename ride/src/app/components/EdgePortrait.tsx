@@ -5,6 +5,7 @@ import portraitUrl from '../../assets/vervaeke-edge-portrait.jpg'
 interface PortraitPosition {
   left: number
   top: number
+  mode: 'right' | 'left' | 'top' | 'top-left'
 }
 
 const DISPLAY_MS = 3_000
@@ -25,27 +26,35 @@ function choosePosition(): PortraitPosition {
   const viewportWidth = document.documentElement.clientWidth
   const viewportHeight = document.documentElement.clientHeight
   const boxes = Array.from(
-    document.querySelectorAll<HTMLElement>('.app-shell .app-header, .app-shell .translation-surface, .app-shell .submit-card, .app-shell .activity-detail, .app-shell .activity-feed'),
+    document.querySelectorAll<HTMLElement>('.app-shell .app-header, .app-shell .translate-card'),
   ).filter((box) => {
     const rect = box.getBoundingClientRect()
     return rect.height > 0 && rect.bottom > 0 && rect.top < viewportHeight
   })
   const box = boxes[Math.floor(Math.random() * boxes.length)]
-  if (!box) return { left: viewportWidth - PORTRAIT_WIDTH, top: Math.max(0, viewportHeight / 2 - PORTRAIT_WIDTH / 2) }
+  if (!box) return { left: viewportWidth - PORTRAIT_WIDTH, top: Math.max(0, viewportHeight / 2 - PORTRAIT_WIDTH / 2), mode: 'right' }
 
   const rect = box.getBoundingClientRect()
-  const side = Math.random() < 0.5 ? 'left' : 'right'
-  const left = side === 'left' ? rect.left - PORTRAIT_WIDTH * 0.35 : rect.right - PORTRAIT_WIDTH * 0.65
-  const top = rect.top + randomBetween(0.15, 0.72) * Math.max(0, rect.height - PORTRAIT_WIDTH)
+  const mode = (['right', 'left', 'top', 'top-left'] as const)[Math.floor(Math.random() * 4)]
+  const inset = 18
+  const left = mode === 'right'
+    ? rect.right - inset
+    : mode === 'left' || mode === 'top-left'
+      ? rect.left - PORTRAIT_WIDTH + inset
+      : rect.left + randomBetween(0.15, 0.72) * Math.max(0, rect.width - PORTRAIT_WIDTH)
+  const top = mode === 'top' || mode === 'top-left'
+    ? rect.top - PORTRAIT_WIDTH + inset
+    : rect.top + randomBetween(0.15, 0.72) * Math.max(0, rect.height - PORTRAIT_WIDTH)
 
   return {
-    left: Math.max(-PORTRAIT_WIDTH * 0.25, Math.min(viewportWidth - PORTRAIT_WIDTH * 0.75, left)),
-    top: Math.max(0, Math.min(viewportHeight - PORTRAIT_WIDTH, top)),
+    left: Math.max(-PORTRAIT_WIDTH, Math.min(viewportWidth - inset, left)),
+    top: Math.max(-PORTRAIT_WIDTH, Math.min(viewportHeight - inset, top)),
+    mode,
   }
 }
 
 export default function EdgePortrait() {
-  const [position, setPosition] = useState<PortraitPosition>({ left: 0, top: 0 })
+  const [position, setPosition] = useState<PortraitPosition>({ left: 0, top: 0, mode: 'top' })
   const [visible, setVisible] = useState(false)
 
   useEffect(() => {
@@ -80,7 +89,8 @@ export default function EdgePortrait() {
   const style = {
     left: `${position.left}px`,
     top: `${position.top}px`,
+    '--portrait-angle': position.mode === 'right' ? '90deg' : position.mode === 'left' ? '-90deg' : position.mode === 'top-left' ? '-45deg' : '0deg',
   } as CSSProperties
 
-  return <img className={`edge-portrait${visible ? ' edge-portrait--visible' : ''}`} src={portraitUrl} alt="" aria-hidden="true" style={style} />
+  return <img className={`edge-portrait edge-portrait--${position.mode}${visible ? ' edge-portrait--visible' : ''}`} src={portraitUrl} alt="" aria-hidden="true" style={style} />
 }

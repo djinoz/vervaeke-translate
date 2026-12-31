@@ -9,7 +9,7 @@
 
 .edge-portrait {
   position: fixed;
-  z-index: 30;
+  z-index: 0;
   width: 96px;
   height: 96px;
   object-fit: cover;
@@ -18,18 +18,57 @@
   box-shadow: 0 12px 24px rgba(27, 42, 74, 0.2);
   pointer-events: none;
   opacity: 0;
-  transform: translateY(105%) rotate(-4deg) scale(0.96);
+  transform: translateY(105%) rotate(var(--portrait-angle)) scale(0.96);
+}
+
+.app-header,
+.translate-card {
+  position: relative;
+  z-index: 1;
 }
 
 .edge-portrait--visible {
-  animation: edge-portrait-peek 3s ease-in-out both;
+  animation: edge-portrait-peek-top 3s ease-in-out both;
 }
 
-@keyframes edge-portrait-peek {
-  0% { opacity: 0; transform: translateY(105%) rotate(-4deg) scale(0.96); }
-  33% { opacity: 1; transform: translateY(0) rotate(2deg) scale(1); }
-  66% { opacity: 1; transform: translateY(0) rotate(-2deg) scale(1); }
-  100% { opacity: 0; transform: translateY(105%) rotate(4deg) scale(0.96); }
+.edge-portrait--visible.edge-portrait--right {
+  animation-name: edge-portrait-peek-right;
+}
+
+.edge-portrait--visible.edge-portrait--left {
+  animation-name: edge-portrait-peek-left;
+}
+
+.edge-portrait--visible.edge-portrait--top-left {
+  animation-name: edge-portrait-peek-top-left;
+}
+
+@keyframes edge-portrait-peek-right {
+  0% { opacity: 0; transform: translateX(105%) rotate(var(--portrait-angle)) scale(0.96); }
+  33% { opacity: 1; transform: translateX(0) rotate(var(--portrait-angle)) scale(1); }
+  66% { opacity: 1; transform: translateX(0) rotate(var(--portrait-angle)) scale(1); }
+  100% { opacity: 0; transform: translateX(105%) rotate(var(--portrait-angle)) scale(0.96); }
+}
+
+@keyframes edge-portrait-peek-left {
+  0% { opacity: 0; transform: translateX(-105%) rotate(var(--portrait-angle)) scale(0.96); }
+  33% { opacity: 1; transform: translateX(0) rotate(var(--portrait-angle)) scale(1); }
+  66% { opacity: 1; transform: translateX(0) rotate(var(--portrait-angle)) scale(1); }
+  100% { opacity: 0; transform: translateX(-105%) rotate(var(--portrait-angle)) scale(0.96); }
+}
+
+@keyframes edge-portrait-peek-top {
+  0% { opacity: 0; transform: translateY(-105%) rotate(var(--portrait-angle)) scale(0.96); }
+  33% { opacity: 1; transform: translateY(0) rotate(var(--portrait-angle)) scale(1); }
+  66% { opacity: 1; transform: translateY(0) rotate(var(--portrait-angle)) scale(1); }
+  100% { opacity: 0; transform: translateY(-105%) rotate(var(--portrait-angle)) scale(0.96); }
+}
+
+@keyframes edge-portrait-peek-top-left {
+  0% { opacity: 0; transform: translate(-105%, -105%) rotate(var(--portrait-angle)) scale(0.96); }
+  33% { opacity: 1; transform: translate(0) rotate(var(--portrait-angle)) scale(1); }
+  66% { opacity: 1; transform: translate(0) rotate(var(--portrait-angle)) scale(1); }
+  100% { opacity: 0; transform: translate(-105%, -105%) rotate(var(--portrait-angle)) scale(0.96); }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -39,8 +78,8 @@
 }
 
 @keyframes edge-portrait-reduced {
-  0%, 100% { opacity: 0; }
-  33%, 66% { opacity: 1; }
+  0%, 100% { opacity: 0; transform: translate(0) rotate(var(--portrait-angle)) scale(0.96); }
+  33%, 66% { opacity: 1; transform: translate(0) rotate(var(--portrait-angle)) scale(1); }
 }
 
 .app-header,

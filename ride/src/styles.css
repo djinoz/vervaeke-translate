@@ -48,7 +48,7 @@
 
 .fg-vt .edge-portrait {
   position: fixed;
-  z-index: 30;
+  z-index: 0;
   width: 96px;
   height: 96px;
   object-fit: cover;
@@ -57,18 +57,57 @@
   box-shadow: 0 12px 24px rgba(27, 42, 74, 0.2);
   pointer-events: none;
   opacity: 0;
-  transform: translateY(105%) rotate(-4deg) scale(0.96);
+  transform: translateY(105%) rotate(var(--portrait-angle)) scale(0.96);
+}
+
+.fg-vt .app-header,
+.fg-vt .translate-card {
+  position: relative;
+  z-index: 1;
 }
 
 .fg-vt .edge-portrait--visible {
-  animation: fg-vt-edge-portrait-peek 3s ease-in-out both;
+  animation: fg-vt-edge-portrait-peek-top 3s ease-in-out both;
 }
 
-@keyframes fg-vt-edge-portrait-peek {
-  0% { opacity: 0; transform: translateY(105%) rotate(-4deg) scale(0.96); }
-  33% { opacity: 1; transform: translateY(0) rotate(2deg) scale(1); }
-  66% { opacity: 1; transform: translateY(0) rotate(-2deg) scale(1); }
-  100% { opacity: 0; transform: translateY(105%) rotate(4deg) scale(0.96); }
+.fg-vt .edge-portrait--visible.edge-portrait--right {
+  animation-name: fg-vt-edge-portrait-peek-right;
+}
+
+.fg-vt .edge-portrait--visible.edge-portrait--left {
+  animation-name: fg-vt-edge-portrait-peek-left;
+}
+
+.fg-vt .edge-portrait--visible.edge-portrait--top-left {
+  animation-name: fg-vt-edge-portrait-peek-top-left;
+}
+
+@keyframes fg-vt-edge-portrait-peek-right {
+  0% { opacity: 0; transform: translateX(105%) rotate(var(--portrait-angle)) scale(0.96); }
+  33% { opacity: 1; transform: translateX(0) rotate(var(--portrait-angle)) scale(1); }
+  66% { opacity: 1; transform: translateX(0) rotate(var(--portrait-angle)) scale(1); }
+  100% { opacity: 0; transform: translateX(105%) rotate(var(--portrait-angle)) scale(0.96); }
+}
+
+@keyframes fg-vt-edge-portrait-peek-left {
+  0% { opacity: 0; transform: translateX(-105%) rotate(var(--portrait-angle)) scale(0.96); }
+  33% { opacity: 1; transform: translateX(0) rotate(var(--portrait-angle)) scale(1); }
+  66% { opacity: 1; transform: translateX(0) rotate(var(--portrait-angle)) scale(1); }
+  100% { opacity: 0; transform: translateX(-105%) rotate(var(--portrait-angle)) scale(0.96); }
+}
+
+@keyframes fg-vt-edge-portrait-peek-top {
+  0% { opacity: 0; transform: translateY(-105%) rotate(var(--portrait-angle)) scale(0.96); }
+  33% { opacity: 1; transform: translateY(0) rotate(var(--portrait-angle)) scale(1); }
+  66% { opacity: 1; transform: translateY(0) rotate(var(--portrait-angle)) scale(1); }
+  100% { opacity: 0; transform: translateY(-105%) rotate(var(--portrait-angle)) scale(0.96); }
+}
+
+@keyframes fg-vt-edge-portrait-peek-top-left {
+  0% { opacity: 0; transform: translate(-105%, -105%) rotate(var(--portrait-angle)) scale(0.96); }
+  33% { opacity: 1; transform: translate(0) rotate(var(--portrait-angle)) scale(1); }
+  66% { opacity: 1; transform: translate(0) rotate(var(--portrait-angle)) scale(1); }
+  100% { opacity: 0; transform: translate(-105%, -105%) rotate(var(--portrait-angle)) scale(0.96); }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -78,8 +117,8 @@
 }
 
 @keyframes fg-vt-edge-portrait-reduced {
-  0%, 100% { opacity: 0; }
-  33%, 66% { opacity: 1; }
+  0%, 100% { opacity: 0; transform: translate(0) rotate(var(--portrait-angle)) scale(0.96); }
+  33%, 66% { opacity: 1; transform: translate(0) rotate(var(--portrait-angle)) scale(1); }
 }
 
 .fg-vt .app-header,
