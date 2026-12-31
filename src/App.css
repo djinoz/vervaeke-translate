@@ -1,9 +1,46 @@
 .app-shell {
+  position: relative;
   width: min(1120px, calc(100% - 2rem));
   margin: 0 auto;
   padding: 2rem 0 4rem;
   display: grid;
   gap: 1rem;
+}
+
+.edge-portrait {
+  position: fixed;
+  z-index: 30;
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, 0.95);
+  border-radius: 18px;
+  box-shadow: 0 12px 24px rgba(27, 42, 74, 0.2);
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(105%) rotate(-4deg) scale(0.96);
+}
+
+.edge-portrait--visible {
+  animation: edge-portrait-peek 3s ease-in-out both;
+}
+
+@keyframes edge-portrait-peek {
+  0% { opacity: 0; transform: translateY(105%) rotate(-4deg) scale(0.96); }
+  33% { opacity: 1; transform: translateY(0) rotate(2deg) scale(1); }
+  66% { opacity: 1; transform: translateY(0) rotate(-2deg) scale(1); }
+  100% { opacity: 0; transform: translateY(105%) rotate(4deg) scale(0.96); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .edge-portrait--visible {
+    animation-name: edge-portrait-reduced;
+  }
+}
+
+@keyframes edge-portrait-reduced {
+  0%, 100% { opacity: 0; }
+  33%, 66% { opacity: 1; }
 }
 
 .app-header,

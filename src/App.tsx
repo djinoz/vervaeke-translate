@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 
 import './App.css'
 import ActivityView from './components/ActivityView'
+import EdgePortrait from './components/EdgePortrait'
 import ModeratorView from './components/ModeratorView'
 import SubmitSuggestionForm from './components/SubmitSuggestionForm'
 import { seedCorpusEntries, seedCorpusStats, targetLanguageOptions } from './lib/corpus'
@@ -38,6 +39,7 @@ function App() {
 
   return (
     <main className="app-shell">
+      <EdgePortrait />
       <header className="app-header">
         <div>
           <h1>Vervaeke Translate</h1>

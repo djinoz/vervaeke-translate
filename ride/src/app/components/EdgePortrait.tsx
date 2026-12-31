@@ -1,0 +1,86 @@
+import { useEffect, useState, type CSSProperties } from 'react'
+
+import portraitUrl from '../../assets/vervaeke-edge-portrait.jpg'
+
+interface PortraitPosition {
+  left: number
+  top: number
+}
+
+const DISPLAY_MS = 3_000
+const PORTRAIT_WIDTH = 96
+
+function randomBetween(min: number, max: number): number {
+  return min + Math.random() * (max - min)
+}
+
+function delayRangeForCycle(cycle: number): [number, number] {
+  // Start playful, then settle into the quieter 5–15 second rhythm.
+  const minSeconds = Math.min(5, 3 + cycle)
+  const maxSeconds = Math.min(15, 6 + cycle * 3)
+  return [minSeconds * 1_000, maxSeconds * 1_000]
+}
+
+function choosePosition(): PortraitPosition {
+  const viewportWidth = document.documentElement.clientWidth
+  const viewportHeight = document.documentElement.clientHeight
+  const boxes = Array.from(
+    document.querySelectorAll<HTMLElement>('.app-shell .app-header, .app-shell .translation-surface, .app-shell .submit-card, .app-shell .activity-detail, .app-shell .activity-feed'),
+  ).filter((box) => {
+    const rect = box.getBoundingClientRect()
+    return rect.height > 0 && rect.bottom > 0 && rect.top < viewportHeight
+  })
+  const box = boxes[Math.floor(Math.random() * boxes.length)]
+  if (!box) return { left: viewportWidth - PORTRAIT_WIDTH, top: Math.max(0, viewportHeight / 2 - PORTRAIT_WIDTH / 2) }
+
+  const rect = box.getBoundingClientRect()
+  const side = Math.random() < 0.5 ? 'left' : 'right'
+  const left = side === 'left' ? rect.left - PORTRAIT_WIDTH * 0.35 : rect.right - PORTRAIT_WIDTH * 0.65
+  const top = rect.top + randomBetween(0.15, 0.72) * Math.max(0, rect.height - PORTRAIT_WIDTH)
+
+  return {
+    left: Math.max(-PORTRAIT_WIDTH * 0.25, Math.min(viewportWidth - PORTRAIT_WIDTH * 0.75, left)),
+    top: Math.max(0, Math.min(viewportHeight - PORTRAIT_WIDTH, top)),
+  }
+}
+
+export default function EdgePortrait() {
+  const [position, setPosition] = useState<PortraitPosition>({ left: 0, top: 0 })
+  const [visible, setVisible] = useState(false)
+
+  useEffect(() => {
+    let delayTimer: number | undefined
+    let hideTimer: number | undefined
+    let cancelled = false
+    let cycle = 0
+
+    const schedule = () => {
+      const [minDelayMs, maxDelayMs] = delayRangeForCycle(cycle)
+      delayTimer = window.setTimeout(() => {
+        if (cancelled) return
+        cycle += 1
+        setPosition(choosePosition())
+        setVisible(true)
+        hideTimer = window.setTimeout(() => {
+          if (cancelled) return
+          setVisible(false)
+          schedule()
+        }, DISPLAY_MS)
+      }, randomBetween(minDelayMs, maxDelayMs))
+    }
+
+    schedule()
+    return () => {
+      cancelled = true
+      if (delayTimer !== undefined) window.clearTimeout(delayTimer)
+      if (hideTimer !== undefined) window.clearTimeout(hideTimer)
+    }
+  }, [])
+
+  const style = {
+    left: `${position.left}px`,
+    top: `${position.top}px`,
+  } as CSSProperties
+
+  return <img className={`edge-portrait${visible ? ' edge-portrait--visible' : ''}`} src={portraitUrl} alt="" aria-hidden="true" style={style} />
+}

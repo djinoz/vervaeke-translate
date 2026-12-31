@@ -4,6 +4,7 @@
 import { useEffect, useMemo, useState } from 'react'
 
 import ActivityView from './components/ActivityView'
+import EdgePortrait from './components/EdgePortrait'
 import { ModerationPanel } from './components/ModerationPanel'
 import SubmitSuggestionForm from './components/SubmitSuggestionForm'
 import { seedCorpusEntries, seedCorpusStats, targetLanguageOptions } from './lib/corpus'
@@ -83,6 +84,7 @@ export function App() {
 
   return (
     <main className="app-shell">
+      <EdgePortrait />
       <header className="app-header">
         <div>
           <h1>Vervaeke Translate</h1>
