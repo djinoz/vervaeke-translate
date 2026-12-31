@@ -18,8 +18,8 @@ function randomBetween(min: number, max: number): number {
 
 function delayRangeForCycle(cycle: number): [number, number] {
   // Start playful, then settle into the quieter 5–15 second rhythm.
-  const minSeconds = Math.min(5, 3 + cycle)
-  const maxSeconds = Math.min(15, 6 + cycle * 3)
+  const minSeconds = Math.min(5, 2 + cycle)
+  const maxSeconds = Math.min(15, 4 + cycle * 3)
   return [minSeconds * 1_000, maxSeconds * 1_000]
 }
 
