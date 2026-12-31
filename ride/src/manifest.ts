@@ -2,7 +2,7 @@ import type { PluginManifest } from '@fairground/runtime';
 
 export const manifest: PluginManifest = {
   id: 'vervaeke-translate',
-  version: '1.0.1',
+  version: '1.0.2',
   apiVersion: '1',
   title: 'Vervaeke Translate',
   shortDescription: 'Translate Vervaeke into words a normal human can parse, and suggest better ones.',

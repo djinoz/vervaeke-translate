@@ -8,8 +8,9 @@ interface PortraitPosition {
   mode: 'right' | 'left' | 'top' | 'top-left'
 }
 
-const DISPLAY_MS = 3_000
+const DISPLAY_MS = 2_500
 const PORTRAIT_WIDTH = 96
+const PORTRAIT_INSET = 18
 
 function randomBetween(min: number, max: number): number {
   return min + Math.random() * (max - min)
@@ -36,14 +37,14 @@ function choosePosition(): PortraitPosition {
 
   const rect = box.getBoundingClientRect()
   const mode = (['right', 'left', 'top', 'top-left'] as const)[Math.floor(Math.random() * 4)]
-  const inset = 18
+  const inset = PORTRAIT_INSET
   const left = mode === 'right'
-    ? rect.right - inset
+    ? rect.right - PORTRAIT_WIDTH
     : mode === 'left' || mode === 'top-left'
-      ? rect.left - PORTRAIT_WIDTH + inset
+      ? rect.left
       : rect.left + randomBetween(0.15, 0.72) * Math.max(0, rect.width - PORTRAIT_WIDTH)
   const top = mode === 'top' || mode === 'top-left'
-    ? rect.top - PORTRAIT_WIDTH + inset
+    ? rect.top
     : rect.top + randomBetween(0.15, 0.72) * Math.max(0, rect.height - PORTRAIT_WIDTH)
 
   return {
@@ -90,6 +91,8 @@ export default function EdgePortrait() {
     left: `${position.left}px`,
     top: `${position.top}px`,
     '--portrait-angle': position.mode === 'right' ? '90deg' : position.mode === 'left' ? '-90deg' : position.mode === 'top-left' ? '-45deg' : '0deg',
+    '--portrait-out-x': position.mode === 'right' || position.mode === 'top' ? `${PORTRAIT_WIDTH - PORTRAIT_INSET}px` : `${-(PORTRAIT_WIDTH - PORTRAIT_INSET)}px`,
+    '--portrait-out-y': position.mode === 'top' || position.mode === 'top-left' ? `${-(PORTRAIT_WIDTH - PORTRAIT_INSET)}px` : '0px',
   } as CSSProperties
 
   return <img className={`edge-portrait edge-portrait--${position.mode}${visible ? ' edge-portrait--visible' : ''}`} src={portraitUrl} alt="" aria-hidden="true" style={style} />

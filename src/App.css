@@ -44,31 +44,31 @@
 }
 
 @keyframes edge-portrait-peek-right {
-  0% { opacity: 0; transform: translateX(105%) rotate(var(--portrait-angle)) scale(0.96); }
-  33% { opacity: 1; transform: translateX(0) rotate(var(--portrait-angle)) scale(1); }
-  66% { opacity: 1; transform: translateX(0) rotate(var(--portrait-angle)) scale(1); }
-  100% { opacity: 0; transform: translateX(105%) rotate(var(--portrait-angle)) scale(0.96); }
+  0% { opacity: 1; transform: translate(0) rotate(var(--portrait-angle)) scale(0.96); }
+  40% { opacity: 1; transform: translate(var(--portrait-out-x), var(--portrait-out-y)) rotate(var(--portrait-angle)) scale(1); }
+  60% { opacity: 1; transform: translate(var(--portrait-out-x), var(--portrait-out-y)) rotate(var(--portrait-angle)) scale(1); }
+  100% { opacity: 0; transform: translate(0) rotate(var(--portrait-angle)) scale(0.96); }
 }
 
 @keyframes edge-portrait-peek-left {
-  0% { opacity: 0; transform: translateX(-105%) rotate(var(--portrait-angle)) scale(0.96); }
-  33% { opacity: 1; transform: translateX(0) rotate(var(--portrait-angle)) scale(1); }
-  66% { opacity: 1; transform: translateX(0) rotate(var(--portrait-angle)) scale(1); }
-  100% { opacity: 0; transform: translateX(-105%) rotate(var(--portrait-angle)) scale(0.96); }
+  0% { opacity: 1; transform: translate(0) rotate(var(--portrait-angle)) scale(0.96); }
+  40% { opacity: 1; transform: translate(var(--portrait-out-x), var(--portrait-out-y)) rotate(var(--portrait-angle)) scale(1); }
+  60% { opacity: 1; transform: translate(var(--portrait-out-x), var(--portrait-out-y)) rotate(var(--portrait-angle)) scale(1); }
+  100% { opacity: 0; transform: translate(0) rotate(var(--portrait-angle)) scale(0.96); }
 }
 
 @keyframes edge-portrait-peek-top {
-  0% { opacity: 0; transform: translateY(-105%) rotate(var(--portrait-angle)) scale(0.96); }
-  33% { opacity: 1; transform: translateY(0) rotate(var(--portrait-angle)) scale(1); }
-  66% { opacity: 1; transform: translateY(0) rotate(var(--portrait-angle)) scale(1); }
-  100% { opacity: 0; transform: translateY(-105%) rotate(var(--portrait-angle)) scale(0.96); }
+  0% { opacity: 1; transform: translate(0) rotate(var(--portrait-angle)) scale(0.96); }
+  40% { opacity: 1; transform: translate(var(--portrait-out-x), var(--portrait-out-y)) rotate(var(--portrait-angle)) scale(1); }
+  60% { opacity: 1; transform: translate(var(--portrait-out-x), var(--portrait-out-y)) rotate(var(--portrait-angle)) scale(1); }
+  100% { opacity: 0; transform: translate(0) rotate(var(--portrait-angle)) scale(0.96); }
 }
 
 @keyframes edge-portrait-peek-top-left {
-  0% { opacity: 0; transform: translate(-105%, -105%) rotate(var(--portrait-angle)) scale(0.96); }
-  33% { opacity: 1; transform: translate(0) rotate(var(--portrait-angle)) scale(1); }
-  66% { opacity: 1; transform: translate(0) rotate(var(--portrait-angle)) scale(1); }
-  100% { opacity: 0; transform: translate(-105%, -105%) rotate(var(--portrait-angle)) scale(0.96); }
+  0% { opacity: 1; transform: translate(0) rotate(var(--portrait-angle)) scale(0.96); }
+  40% { opacity: 1; transform: translate(var(--portrait-out-x), var(--portrait-out-y)) rotate(var(--portrait-angle)) scale(1); }
+  60% { opacity: 1; transform: translate(var(--portrait-out-x), var(--portrait-out-y)) rotate(var(--portrait-angle)) scale(1); }
+  100% { opacity: 0; transform: translate(0) rotate(var(--portrait-angle)) scale(0.96); }
 }
 
 @media (prefers-reduced-motion: reduce) {
